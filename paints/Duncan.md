@@ -75,6 +75,7 @@
 |Flaming Forge Orange|Wave 2|233|165|68|![#E9A544](https://placehold.co/15x15/E9A544/E9A544.png) `#E9A544`|
 |Flesh Wash|Wave 1|196|166|120|![#C4A678](https://placehold.co/15x15/C4A678/C4A678.png) `#C4A678`|
 |Frost Blue|Wave 3|120|150|157|![#78969D](https://placehold.co/15x15/78969D/78969D.png) `#78969D`|
+|Fur Cloak|Wave 1|145|82|77|![#91524D](https://placehold.co/15x15/91524D/91524D.png) `#91524D`|
 |Fury Green|Wave 2|108|107|75|![#6C6B4B](https://placehold.co/15x15/6C6B4B/6C6B4B.png) `#6C6B4B`|
 |Ghoul Green|Wave 2|82|189|151|![#52BD97](https://placehold.co/15x15/52BD97/52BD97.png) `#52BD97`|
 |Gigawatt Blue|Wave 2|87|183|232|![#57B7E8](https://placehold.co/15x15/57B7E8/57B7E8.png) `#57B7E8`|
@@ -118,6 +119,7 @@
 |Omega Blue|Wave 3|88|185|182|![#58B9B6](https://placehold.co/15x15/58B9B6/58B9B6.png) `#58B9B6`|
 |Orange Flare|Wave 1|235|113|64|![#EB7140](https://placehold.co/15x15/EB7140/EB7140.png) `#EB7140`|
 |Orange Glaze|Wave 2|248|159|91|![#F89F5B](https://placehold.co/15x15/F89F5B/F89F5B.png) `#F89F5B`|
+|Orc Flesh Wash|Wave 1|82|133|76|![#52854C](https://placehold.co/15x15/52854C/52854C.png) `#52854C`|
 |Orc Hide|Wave 2|123|155|104|![#7B9B68](https://placehold.co/15x15/7B9B68/7B9B68.png) `#7B9B68`|
 |Overlord Brass|Wave 2|214|175|131|![#D6AF83](https://placehold.co/15x15/D6AF83/D6AF83.png) `#D6AF83`|
 |Oxidation Green|Wave 3|52|68|76|![#34444C](https://placehold.co/15x15/34444C/34444C.png) `#34444C`|
@@ -129,7 +131,6 @@
 |Plate Armour|Wave 1|120|121|121|![#787979](https://placehold.co/15x15/787979/787979.png) `#787979`|
 |Platinum Crown|Wave 2|206|194|164|![#CEC2A4](https://placehold.co/15x15/CEC2A4/CEC2A4.png) `#CEC2A4`|
 |Purple Glaze|Wave 2|182|121|170|![#B679AA](https://placehold.co/15x15/B679AA/B679AA.png) `#B679AA`|
-|RC Flesh Wash|Wave 1|82|133|76|![#52854C](https://placehold.co/15x15/52854C/52854C.png) `#52854C`|
 |Ranger Cloak|Wave 2|125|131|81|![#7D8351](https://placehold.co/15x15/7D8351/7D8351.png) `#7D8351`|
 |Ray Gun Glow|Wave 2|71|176|194|![#47B0C2](https://placehold.co/15x15/47B0C2/47B0C2.png) `#47B0C2`|
 |Red Glaze|Wave 2|243|131|102|![#F38366](https://placehold.co/15x15/F38366/F38366.png) `#F38366`|
@@ -169,7 +170,6 @@
 |Troll Snot Green|Wave 2|156|197|117|![#9CC575](https://placehold.co/15x15/9CC575/9CC575.png) `#9CC575`|
 |Trooper White|Wave 1|236|234|223|![#ECEADF](https://placehold.co/15x15/ECEADF/ECEADF.png) `#ECEADF`|
 |Twin Suns Yellow|Wave 3|229|230|172|![#E5E6AC](https://placehold.co/15x15/E5E6AC/E5E6AC.png) `#E5E6AC`|
-|Ur Cloak|Wave 1|145|82|77|![#91524D](https://placehold.co/15x15/91524D/91524D.png) `#91524D`|
 |Vambrace Brown|Wave 3|156|116|92|![#9C745C](https://placehold.co/15x15/9C745C/9C745C.png) `#9C745C`|
 |Vampire Fang|Wave 1|203|184|155|![#CBB89B](https://placehold.co/15x15/CBB89B/CBB89B.png) `#CBB89B`|
 |Von Evile Pimple|Wave 3|34|1|46|![#22012E](https://placehold.co/15x15/22012E/22012E.png) `#22012E`|

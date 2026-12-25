@@ -25,8 +25,8 @@
 |Arphen Jade|Fantasy & Games Range|3|93|83|![#035D53](https://placehold.co/15x15/035D53/035D53.png) `#035D53`|
 |Art Black|Artist Range|16|16|16|![#101010](https://placehold.co/15x15/101010/101010.png) `#101010`|
 |Art White|Artist Range|254|254|254|![#FEFEFE](https://placehold.co/15x15/FEFEFE/FEFEFE.png) `#FEFEFE`|
-|Artic Blue|Artist Range|136|143|161|![#888FA1](https://placehold.co/15x15/888FA1/888FA1.png) `#888FA1`|
 |Artic Blue|Scale Color Range|159|179|188|![#9FB3BC](https://placehold.co/15x15/9FB3BC/9FB3BC.png) `#9FB3BC`|
+|Artic Blue|Artist Range|136|143|161|![#888FA1](https://placehold.co/15x15/888FA1/888FA1.png) `#888FA1`|
 |Baal Crimson|Fantasy & Games Range|225|26|57|![#E11A39](https://placehold.co/15x15/E11A39/E11A39.png) `#E11A39`|
 |Basic Flesh|Scale Color Range|208|179|147|![#D0B393](https://placehold.co/15x15/D0B393/D0B393.png) `#D0B393`|
 |Basilisk Green|Instant Colors Range|61|81|82|![#3D5152](https://placehold.co/15x15/3D5152/3D5152.png) `#3D5152`|
@@ -156,6 +156,7 @@
 |Inktense Green|Inktensity Range|4|62|50|![#043E32](https://placehold.co/15x15/043E32/043E32.png) `#043E32`|
 |Inktense Red|Inktensity Range|169|30|33|![#A91E21](https://placehold.co/15x15/A91E21/A91E21.png) `#A91E21`|
 |Inktense Violet|Inktensity Range|73|25|111|![#49196F](https://placehold.co/15x15/49196F/49196F.png) `#49196F`|
+|Inktense White|Inktensity Range|246|246|246|![#F6F6F6](https://placehold.co/15x15/F6F6F6/F6F6F6.png) `#F6F6F6`|
 |Inktense Wood|Inktensity Range|73|51|38|![#493326](https://placehold.co/15x15/493326/493326.png) `#493326`|
 |Inktense Yellow|Inktensity Range|227|190|21|![#E3BE15](https://placehold.co/15x15/E3BE15/E3BE15.png) `#E3BE15`|
 |Innsmouth Blue|Fantasy & Games Range|0|89|107|![#00596B](https://placehold.co/15x15/00596B/00596B.png) `#00596B`|

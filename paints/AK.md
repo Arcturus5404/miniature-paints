@@ -13,21 +13,22 @@
 |7k Russian Tan|AK748|AFV|118|106|68|![#766A44](https://placehold.co/15x15/766A44/766A44.png) `#766A44`|
 |A-14 Interior Steel Grey|AK2241|Air|74|74|74|![#4A4A4A](https://placehold.co/15x15/4A4A4A/4A4A4A.png) `#4A4A4A`|
 |A-14 Interior Steel Grey|AK11911|Air (3rd Gen)|99|113|116|![#637174](https://placehold.co/15x15/637174/637174.png) `#637174`|
-|A-18f Light Grey-blue|AK2254|Air|135|166|160|![#87A6A0](https://placehold.co/15x15/87A6A0/87A6A0.png) `#87A6A0`|
 |A-18f Light Grey-blue|AK11912|Air (3rd Gen)|131|163|152|![#83A398](https://placehold.co/15x15/83A398/83A398.png) `#83A398`|
-|A-19f Grass Green|AK2255|Air|83|102|57|![#536639](https://placehold.co/15x15/536639/536639.png) `#536639`|
+|A-18f Light Grey-blue|AK2254|Air|135|166|160|![#87A6A0](https://placehold.co/15x15/87A6A0/87A6A0.png) `#87A6A0`|
 |A-19f Grass Green|AK11913|Air (3rd Gen)|82|100|58|![#52643A](https://placehold.co/15x15/52643A/52643A.png) `#52643A`|
-|A-21m Light Yellowish Brown|AK2248|Air|131|116|75|![#83744B](https://placehold.co/15x15/83744B/83744B.png) `#83744B`|
+|A-19f Grass Green|AK2255|Air|83|102|57|![#536639](https://placehold.co/15x15/536639/536639.png) `#536639`|
 |A-21m Light Yellowish Brown|AK11914|Air (3rd Gen)|143|135|98|![#8F8762](https://placehold.co/15x15/8F8762/8F8762.png) `#8F8762`|
+|A-21m Light Yellowish Brown|AK2248|Air|131|116|75|![#83744B](https://placehold.co/15x15/83744B/83744B.png) `#83744B`|
 |Adc Grey Fs 16473|AK11867|Air (3rd Gen)|159|170|166|![#9FAAA6](https://placehold.co/15x15/9FAAA6/9FAAA6.png) `#9FAAA6`|
-|Ae-9/aii Light Grey|AK2251|Air|133|140|98|![#858C62](https://placehold.co/15x15/858C62/858C62.png) `#858C62`|
 |Ae-9/aii Light Grey|AK11908|Air (3rd Gen)|211|212|206|![#D3D4CE](https://placehold.co/15x15/D3D4CE/D3D4CE.png) `#D3D4CE`|
+|Ae-9/aii Light Grey|AK2251|Air|133|140|98|![#858C62](https://placehold.co/15x15/858C62/858C62.png) `#858C62`|
+|Afro Shadow|AK11276|Color Punch (3rd Gen)|36|22|27|![#24161B](https://placehold.co/15x15/24161B/24161B.png) `#24161B`|
 |Aggressor Blue Fs 35109|AK11877|Air (3rd Gen)|59|108|113|![#3B6C71](https://placehold.co/15x15/3B6C71/3B6C71.png) `#3B6C71`|
 |Aggressor Grey Fs 36251|AK11885|Air (3rd Gen)|129|130|132|![#818284](https://placehold.co/15x15/818284/818284.png) `#818284`|
 |Aii Green|AK11909|Air (3rd Gen)|50|61|27|![#323D1B](https://placehold.co/15x15/323D1B/323D1B.png) `#323D1B`|
 |Aii Green|AK2252|Air|52|63|33|![#343F21](https://placehold.co/15x15/343F21/343F21.png) `#343F21`|
-|Aii Light Blue|AK11910|Air (3rd Gen)|123|163|173|![#7BA3AD](https://placehold.co/15x15/7BA3AD/7BA3AD.png) `#7BA3AD`|
 |Aii Light Blue|AK2253|Air|127|166|173|![#7FA6AD](https://placehold.co/15x15/7FA6AD/7FA6AD.png) `#7FA6AD`|
+|Aii Light Blue|AK11910|Air (3rd Gen)|123|163|173|![#7BA3AD](https://placehold.co/15x15/7BA3AD/7BA3AD.png) `#7BA3AD`|
 |Air Superiority Blue Fs 35450|AK11879|Air (3rd Gen)|137|175|194|![#89AFC2](https://placehold.co/15x15/89AFC2/89AFC2.png) `#89AFC2`|
 |Aircraft Grey Green|AK2018|Air|73|78|56|![#494E38](https://placehold.co/15x15/494E38/494E38.png) `#494E38`|
 |Alga Green|AK11152|Standard (3rd Gen)|85|94|27|![#555E1B](https://placehold.co/15x15/555E1B/555E1B.png) `#555E1B`|
@@ -41,8 +42,8 @@
 |Amt-11 Blue-grey|AK11917|Air (3rd Gen)|70|89|96|![#465960](https://placehold.co/15x15/465960/465960.png) `#465960`|
 |Amt-12 Dark Grey|AK11918|Air (3rd Gen)|41|52|54|![#293436](https://placehold.co/15x15/293436/293436.png) `#293436`|
 |Amt-12 Dark Grey|AK2246|Air|41|41|41|![#292929](https://placehold.co/15x15/292929/292929.png) `#292929`|
-|Amt-4 (a-24m) Green|AK11915|Air (3rd Gen)|64|80|33|![#405021](https://placehold.co/15x15/405021/405021.png) `#405021`|
 |Amt-4 (a-24m) Green|AK2242|Air|44|43|25|![#2C2B19](https://placehold.co/15x15/2C2B19/2C2B19.png) `#2C2B19`|
+|Amt-4 (a-24m) Green|AK11915|Air (3rd Gen)|64|80|33|![#405021](https://placehold.co/15x15/405021/405021.png) `#405021`|
 |Amt-7 (a-26m) Black|AK2243|Air|10|10|10|![#0A0A0A](https://placehold.co/15x15/0A0A0A/0A0A0A.png) `#0A0A0A`|
 |Amt-7 (a-28m) Light Blue|AK2244|Air|104|132|144|![#688490](https://placehold.co/15x15/688490/688490.png) `#688490`|
 |Amt-7 Light Blue|AK11916|Air (3rd Gen)|103|144|166|![#6790A6](https://placehold.co/15x15/6790A6/6790A6.png) `#6790A6`|
@@ -71,26 +72,33 @@
 |Basic Intense Yellow|AK3037|Figures|255|207|0|![#FFCF00](https://placehold.co/15x15/FFCF00/FFCF00.png) `#FFCF00`|
 |Basic Skin Tone|AK11052|Standard (3rd Gen)|247|181|123|![#F7B57B](https://placehold.co/15x15/F7B57B/F7B57B.png) `#F7B57B`|
 |Battleship Grey|AK2284|Air|118|138|137|![#768A89](https://placehold.co/15x15/768A89/768A89.png) `#768A89`|
+|Beast Brown|AK11278|Color Punch (3rd Gen)|100|49|33|![#643121](https://placehold.co/15x15/643121/643121.png) `#643121`|
 |Beige|AK11030|Standard (3rd Gen)|226|184|72|![#E2B848](https://placehold.co/15x15/E2B848/E2B848.png) `#E2B848`|
 |Beige / Splittermuster Light|AK3045|Figures|129|143|108|![#818F6C](https://placehold.co/15x15/818F6C/818F6C.png) `#818F6C`|
 |Beige Brown|AK3054|Figures|143|94|54|![#8F5E36](https://placehold.co/15x15/8F5E36/8F5E36.png) `#8F5E36`|
 |Beige Red|AK11064|Standard (3rd Gen)|222|147|90|![#DE935A](https://placehold.co/15x15/DE935A/DE935A.png) `#DE935A`|
+|Bile Yellow|Ak17008|Quick Gen|230|226|43|![#E6E22B](https://placehold.co/15x15/E6E22B/E6E22B.png) `#E6E22B`|
 |Black|AK11029|Intense (3rd Gen)|16|18|7|![#101207](https://placehold.co/15x15/101207/101207.png) `#101207`|
+|Black|Ak17049|Quick Gen|60|60|60|![#3C3C3C](https://placehold.co/15x15/3C3C3C/3C3C3C.png) `#3C3C3C`|
 |Black Green|AK11160|Standard (3rd Gen)|19|30|13|![#131E0D](https://placehold.co/15x15/131E0D/131E0D.png) `#131E0D`|
 |Black Grey|AK4008|AFV|43|43|43|![#2B2B2B](https://placehold.co/15x15/2B2B2B/2B2B2B.png) `#2B2B2B`|
 |Black Grey / Bla Uniform|AK3006|Figures|43|35|33|![#2B2321](https://placehold.co/15x15/2B2321/2B2321.png) `#2B2321`|
 |Black Primer|AK11242|Primer (3rd Gen)|35|33|37|![#232125](https://placehold.co/15x15/232125/232125.png) `#232125`|
+|Black Purple|AK11270|Color Punch (3rd Gen)|31|21|44|![#1F152C](https://placehold.co/15x15/1F152C/1F152C.png) `#1F152C`|
 |Black Red|AK11098|Standard (3rd Gen)|66|39|30|![#42271E](https://placehold.co/15x15/42271E/42271E.png) `#42271E`|
 |Black Rubber|AK3007|Figures|33|25|23|![#211917](https://placehold.co/15x15/211917/211917.png) `#211917`|
 |Black Uniform Base|AK3002|Figures|42|35|25|![#2A2319](https://placehold.co/15x15/2A2319/2A2319.png) `#2A2319`|
 |Black Uniform Base|AK11407|Figures (3rd Gen)|16|16|14|![#10100E](https://placehold.co/15x15/10100E/10100E.png) `#10100E`|
 |Bleached Linen|AK2293|Air|245|232|180|![#F5E8B4](https://placehold.co/15x15/F5E8B4/F5E8B4.png) `#F5E8B4`|
 |Blood Red|AK11089|Standard (3rd Gen)|197|34|25|![#C52219](https://placehold.co/15x15/C52219/C52219.png) `#C52219`|
+|Blue Black|Ak17051|Quick Gen|36|45|54|![#242D36](https://placehold.co/15x15/242D36/242D36.png) `#242D36`|
 |Blue Fs 35190|AK11878|Air (3rd Gen)|92|151|159|![#5C979F](https://placehold.co/15x15/5C979F/5C979F.png) `#5C979F`|
 |Blue Gray|AK4145|AFV|102|130|151|![#668297](https://placehold.co/15x15/668297/668297.png) `#668297`|
 |Blue Grey|AK11011|Standard (3rd Gen)|199|208|205|![#C7D0CD](https://placehold.co/15x15/C7D0CD/C7D0CD.png) `#C7D0CD`|
 |Blue Violet|AK11070|Standard (3rd Gen)|136|109|164|![#886DA4](https://placehold.co/15x15/886DA4/886DA4.png) `#886DA4`|
 |Blue-green|AK11169|Standard (3rd Gen)|53|133|120|![#358578](https://placehold.co/15x15/358578/358578.png) `#358578`|
+|Bluish Grey|Ak17042|Quick Gen|60|83|89|![#3C5359](https://placehold.co/15x15/3C5359/3C5359.png) `#3C5359`|
+|Bone Brown|Ak17058|Quick Gen|160|120|58|![#A0783A](https://placehold.co/15x15/A0783A/A0783A.png) `#A0783A`|
 |Bordeaux Red|AK11094|Standard (3rd Gen)|161|59|47|![#A13B2F](https://placehold.co/15x15/A13B2F/A13B2F.png) `#A13B2F`|
 |Brass|AK11194|Metallic (3rd Gen)|165|93|9|![#A55D09](https://placehold.co/15x15/A55D09/A55D09.png) `#A55D09`|
 |Brick Red|AK11093|Standard (3rd Gen)|158|68|41|![#9E4429](https://placehold.co/15x15/9E4429/9E4429.png) `#9E4429`|
@@ -101,14 +109,17 @@
 |British Light Mud|AK11383|AFV (3rd Gen)|165|145|94|![#A5915E](https://placehold.co/15x15/A5915E/A5915E.png) `#A5915E`|
 |British Sand Yellow|AK726|AFV|238|176|65|![#EEB041](https://placehold.co/15x15/EEB041/EEB041.png) `#EEB041`|
 |British Sand Yellow|AK11362|AFV (3rd Gen)|225|164|58|![#E1A43A](https://placehold.co/15x15/E1A43A/E1A43A.png) `#E1A43A`|
+|British Uniform|Ak17076|Quick Gen|145|104|58|![#91683A](https://placehold.co/15x15/91683A/91683A.png) `#91683A`|
 |British Uniform / WWI British Uniform Base -21-|AK3081|Figures|94|75|45|![#5E4B2D](https://placehold.co/15x15/5E4B2D/5E4B2D.png) `#5E4B2D`|
 |British Uniform Base|AK11437|Figures (3rd Gen)|112|84|47|![#70542F](https://placehold.co/15x15/70542F/70542F.png) `#70542F`|
 |British Uniform Lights|AK11438|Figures (3rd Gen)|140|104|42|![#8C682A](https://placehold.co/15x15/8C682A/8C682A.png) `#8C682A`|
+|Bronze|Ak17069|Quick Gen|130|71|29|![#82471D](https://placehold.co/15x15/82471D/82471D.png) `#82471D`|
 |Bronze|AK11196|Metallic (3rd Gen)|127|84|5|![#7F5405](https://placehold.co/15x15/7F5405/7F5405.png) `#7F5405`|
 |Bronze -89-|AK3087|Figures|183|134|41|![#B78629](https://placehold.co/15x15/B78629/B78629.png) `#B78629`|
-|Bronze Green|AK11857|Air (3rd Gen)|39|52|35|![#273423](https://placehold.co/15x15/273423/273423.png) `#273423`|
 |Bronze Green|AK2205|Air|40|53|36|![#283524](https://placehold.co/15x15/283524/283524.png) `#283524`|
+|Bronze Green|AK11857|Air (3rd Gen)|39|52|35|![#273423](https://placehold.co/15x15/273423/273423.png) `#273423`|
 |Bronze Green|AK3043|Figures|58|65|49|![#3A4131](https://placehold.co/15x15/3A4131/3A4131.png) `#3A4131`|
+|Brown Black|Ak17047|Quick Gen|80|62|52|![#503E34](https://placehold.co/15x15/503E34/503E34.png) `#503E34`|
 |Brown Black|AK11418|Figures (3rd Gen)|35|22|13|![#23160D](https://placehold.co/15x15/23160D/23160D.png) `#23160D`|
 |Brown Black|AK3056|Figures|43|38|34|![#2B2622](https://placehold.co/15x15/2B2622/2B2622.png) `#2B2622`|
 |Brown Grey|AK3051|Figures|63|49|40|![#3F3128](https://placehold.co/15x15/3F3128/3F3128.png) `#3F3128`|
@@ -129,11 +140,12 @@
 |Burnt Red|AK11097|Standard (3rd Gen)|83|49|37|![#533125](https://placehold.co/15x15/533125/533125.png) `#533125`|
 |Burnt Tin|AK11198|Metallic (3rd Gen)|51|23|2|![#331702](https://placehold.co/15x15/331702/331702.png) `#331702`|
 |Burnt Umber|AK11111|Standard (3rd Gen)|45|30|1|![#2D1E01](https://placehold.co/15x15/2D1E01/2D1E01.png) `#2D1E01`|
-|Burnt Umber|AK789|AFV|61|54|46|![#3D362E](https://placehold.co/15x15/3D362E/3D362E.png) `#3D362E`|
 |Burnt Umber|AK789|General|61|54|46|![#3D362E](https://placehold.co/15x15/3D362E/3D362E.png) `#3D362E`|
+|Burnt Umber|AK789|AFV|61|54|46|![#3D362E](https://placehold.co/15x15/3D362E/3D362E.png) `#3D362E`|
 |Burnt Umber|AK11229|Ink (3rd Gen)|29|20|5|![#1D1405](https://placehold.co/15x15/1D1405/1D1405.png) `#1D1405`|
 |C2 Trainer Yellow|AK2065|Air|224|141|21|![#E08D15](https://placehold.co/15x15/E08D15/E08D15.png) `#E08D15`|
 |Cadmium Red|AK11085|Standard (3rd Gen)|233|88|44|![#E9582C](https://placehold.co/15x15/E9582C/E9582C.png) `#E9582C`|
+|Camel Brown|Ak17059|Quick Gen|146|94|21|![#925E15](https://placehold.co/15x15/925E15/925E15.png) `#925E15`|
 |Camouflage Green|AK11156|Standard (3rd Gen)|79|65|28|![#4F411C](https://placehold.co/15x15/4F411C/4F411C.png) `#4F411C`|
 |Camouflage Grey Fs 36622|AK11890|Air (3rd Gen)|193|191|178|![#C1BFB2](https://placehold.co/15x15/C1BFB2/C1BFB2.png) `#C1BFB2`|
 |Canvas Tone|AK11436|Figures (3rd Gen)|82|73|42|![#52492A](https://placehold.co/15x15/52492A/52492A.png) `#52492A`|
@@ -142,8 +154,8 @@
 |Carc Tan 686a (fs33446)|AK11349|AFV (3rd Gen)|182|146|98|![#B69262](https://placehold.co/15x15/B69262/B69262.png) `#B69262`|
 |Carmine|AK11091|Standard (3rd Gen)|184|62|38|![#B83E26](https://placehold.co/15x15/B83E26/B83E26.png) `#B83E26`|
 |Cha Kasshoku (tea Colour)|AK2268|Air|104|82|69|![#685245](https://placehold.co/15x15/685245/685245.png) `#685245`|
-|Chipping Color|AK711|General|54|46|43|![#362E2B](https://placehold.co/15x15/362E2B/362E2B.png) `#362E2B`|
 |Chipping Color|AK711|AFV|54|46|43|![#362E2B](https://placehold.co/15x15/362E2B/362E2B.png) `#362E2B`|
+|Chipping Color|AK711|General|54|46|43|![#362E2B](https://placehold.co/15x15/362E2B/362E2B.png) `#362E2B`|
 |Chocolate (chipping)|AK11113|Standard (3rd Gen)|51|30|9|![#331E09](https://placehold.co/15x15/331E09/331E09.png) `#331E09`|
 |Chocolate Brown|AK3021|Figures|94|74|50|![#5E4A32](https://placehold.co/15x15/5E4A32/5E4A32.png) `#5E4A32`|
 |Clear Blue|AK11214|Standard (3rd Gen)|13|38|92|![#0D265C](https://placehold.co/15x15/0D265C/0D265C.png) `#0D265C`|
@@ -157,14 +169,20 @@
 |Cobalt Blue|AK11201|Metallic (3rd Gen)|1|33|54|![#012136](https://placehold.co/15x15/012136/012136.png) `#012136`|
 |Cockpit Grey|AK2304|Air|133|133|121|![#858579](https://placehold.co/15x15/858579/858579.png) `#858579`|
 |Cockpit Turqoise|AK2301|Air|54|118|101|![#367665](https://placehold.co/15x15/367665/367665.png) `#367665`|
+|Cold Green|AK11273|Color Punch (3rd Gen)|18|49|47|![#12312F](https://placehold.co/15x15/12312F/12312F.png) `#12312F`|
+|Cold Steel|Ak17070|Quick Gen|82|107|129|![#526B81](https://placehold.co/15x15/526B81/526B81.png) `#526B81`|
 |Command Green|AK11155|Standard (3rd Gen)|49|46|13|![#312E0D](https://placehold.co/15x15/312E0D/312E0D.png) `#312E0D`|
 |Copper|AK11197|Metallic (3rd Gen)|189|80|11|![#BD500B](https://placehold.co/15x15/BD500B/BD500B.png) `#BD500B`|
+|Copper|Ak17066|Quick Gen|208|135|43|![#D0872B](https://placehold.co/15x15/D0872B/D0872B.png) `#D0872B`|
 |Copper -87-|AK3088|Figures|187|121|86|![#BB7956](https://placehold.co/15x15/BB7956/BB7956.png) `#BB7956`|
+|Cork|AK11119|Standard (3rd Gen)|142|105|73|![#8E6949](https://placehold.co/15x15/8E6949/8E6949.png) `#8E6949`|
 |Cork Brown / Waffen Spring/ Summer Highlight -25-|AK3062|Figures|135|102|69|![#876645](https://placehold.co/15x15/876645/876645.png) `#876645`|
 |Crackle Medium|AK11236|Auxiliary (3rd Gen)|172|172|172|![#ACACAC](https://placehold.co/15x15/ACACAC/ACACAC.png) `#ACACAC`|
 |Cremeweiss|AK11333|AFV (3rd Gen)|232|222|173|![#E8DEAD](https://placehold.co/15x15/E8DEAD/E8DEAD.png) `#E8DEAD`|
+|Crimson Red|Ak17031|Quick Gen|120|26|27|![#781A1B](https://placehold.co/15x15/781A1B/781A1B.png) `#781A1B`|
 |D1 Deep Green Black|AK2063|Air|24|31|24|![#181F18](https://placehold.co/15x15/181F18/181F18.png) `#181F18`|
 |D2 Green Black|AK2064|Air|26|36|37|![#1A2425](https://placehold.co/15x15/1A2425/1A2425.png) `#1A2425`|
+|Dak Green|Ak17073|Quick Gen|76|83|31|![#4C531F](https://placehold.co/15x15/4C531F/4C531F.png) `#4C531F`|
 |Dark Aluminium|AK11208|Metallic (3rd Gen)|120|120|120|![#787878](https://placehold.co/15x15/787878/787878.png) `#787878`|
 |Dark Blue|AK11181|Standard (3rd Gen)|30|45|76|![#1E2D4C](https://placehold.co/15x15/1E2D4C/1E2D4C.png) `#1E2D4C`|
 |Dark Blue / Blue Tank Crew Base -73-|AK3125|Figures|31|40|47|![#1F282F](https://placehold.co/15x15/1F282F/1F282F.png) `#1F282F`|
@@ -172,34 +190,37 @@
 |Dark Blue-grey|AK11164|Standard (3rd Gen)|74|94|83|![#4A5E53](https://placehold.co/15x15/4A5E53/4A5E53.png) `#4A5E53`|
 |Dark Brown|AK11109|Standard (3rd Gen)|83|57|20|![#533914](https://placehold.co/15x15/533914/533914.png) `#533914`|
 |Dark Brown|AK3053|Figures|51|41|31|![#33291F](https://placehold.co/15x15/33291F/33291F.png) `#33291F`|
+|Dark Flesh|Ak17061|Quick Gen|96|58|39|![#603A27](https://placehold.co/15x15/603A27/603A27.png) `#603A27`|
 |Dark Flesh|AK11056|Standard (3rd Gen)|235|164|58|![#EBA43A](https://placehold.co/15x15/EBA43A/EBA43A.png) `#EBA43A`|
 |Dark Ghost Grey Fs 36320|AK11887|Air (3rd Gen)|137|147|156|![#89939C](https://placehold.co/15x15/89939C/89939C.png) `#89939C`|
-|Dark Green|AK11146|Standard (3rd Gen)|34|70|24|![#224618](https://placehold.co/15x15/224618/224618.png) `#224618`|
 |Dark Green|AK11226|Ink (3rd Gen)|1|102|62|![#01663E](https://placehold.co/15x15/01663E/01663E.png) `#01663E`|
 |Dark Green|AK11410|Figures (3rd Gen)|33|47|34|![#212F22](https://placehold.co/15x15/212F22/212F22.png) `#212F22`|
 |Dark Green|AK3023|Figures|41|48|41|![#293029](https://placehold.co/15x15/293029/293029.png) `#293029`|
+|Dark Green|AK11146|Standard (3rd Gen)|34|70|24|![#224618](https://placehold.co/15x15/224618/224618.png) `#224618`|
 |Dark Green (fs34102)|AK11342|AFV (3rd Gen)|54|61|30|![#363D1E](https://placehold.co/15x15/363D1E/363D1E.png) `#363D1E`|
 |Dark Green-grey|AK11133|Standard (3rd Gen)|59|77|61|![#3B4D3D](https://placehold.co/15x15/3B4D3D/3B4D3D.png) `#3B4D3D`|
 |Dark Grey|AK11022|Standard (3rd Gen)|73|74|69|![#494A45](https://placehold.co/15x15/494A45/494A45.png) `#494A45`|
 |Dark Grey / Field Grey Shadows -57-|AK3144|Figures|47|42|36|![#2F2A24](https://placehold.co/15x15/2F2A24/2F2A24.png) `#2F2A24`|
 |Dark Gull Grey Fs 36231|AK11884|Air (3rd Gen)|127|131|134|![#7F8386](https://placehold.co/15x15/7F8386/7F8386.png) `#7F8386`|
-|Dark Olive Drab 41|AK2201|Air|82|79|64|![#524F40](https://placehold.co/15x15/524F40/524F40.png) `#524F40`|
+|Dark Leather|Ak17048|Quick Gen|73|32|26|![#49201A](https://placehold.co/15x15/49201A/49201A.png) `#49201A`|
 |Dark Olive Drab 41|AK11860|Air (3rd Gen)|82|79|64|![#524F40](https://placehold.co/15x15/524F40/524F40.png) `#524F40`|
+|Dark Olive Drab 41|AK2201|Air|82|79|64|![#524F40](https://placehold.co/15x15/524F40/524F40.png) `#524F40`|
 |Dark Olive Green|AK11421|Figures (3rd Gen)|42|53|19|![#2A3513](https://placehold.co/15x15/2A3513/2A3513.png) `#2A3513`|
 |Dark Olive Green / M-43 Uniform Green Olive -43-|AK3071|Figures|67|75|38|![#434B26](https://placehold.co/15x15/434B26/434B26.png) `#434B26`|
 |Dark Olive Green Pfi Disruptive|AK4072|AFV|64|66|52|![#404234](https://placehold.co/15x15/404234/404234.png) `#404234`|
 |Dark Prussian Blue|AK11189|Standard (3rd Gen)|10|12|27|![#0A0C1B](https://placehold.co/15x15/0A0C1B/0A0C1B.png) `#0A0C1B`|
+|Dark Rust|AK708|General|115|64|43|![#73402B](https://placehold.co/15x15/73402B/73402B.png) `#73402B`|
 |Dark Rust|AK708|AFV|115|64|43|![#73402B](https://placehold.co/15x15/73402B/73402B.png) `#73402B`|
 |Dark Rust|AK11107|Standard (3rd Gen)|84|35|3|![#542303](https://placehold.co/15x15/542303/542303.png) `#542303`|
-|Dark Rust|AK708|General|115|64|43|![#73402B](https://placehold.co/15x15/73402B/73402B.png) `#73402B`|
 |Dark Sand|AK11033|Standard (3rd Gen)|230|188|86|![#E6BC56](https://placehold.co/15x15/E6BC56/E6BC56.png) `#E6BC56`|
 |Dark Sand / WWI British Uniform Light -11-|AK3082|Figures|130|105|51|![#826933](https://placehold.co/15x15/826933/826933.png) `#826933`|
-|Dark Sea Blue|AK2234|Air|8|37|51|![#082533](https://placehold.co/15x15/082533/082533.png) `#082533`|
 |Dark Sea Blue|AK11190|Standard (3rd Gen)|13|24|20|![#0D1814](https://placehold.co/15x15/0D1814/0D1814.png) `#0D1814`|
+|Dark Sea Blue|AK2234|Air|8|37|51|![#082533](https://placehold.co/15x15/082533/082533.png) `#082533`|
 |Dark Sea Blue / WWI French Uniform Shadow -72-|AK3103|Figures|21|31|32|![#151F20](https://placehold.co/15x15/151F20/151F20.png) `#151F20`|
 |Dark Sea Grey|AK11015|Standard (3rd Gen)|123|120|115|![#7B7873](https://placehold.co/15x15/7B7873/7B7873.png) `#7B7873`|
 |Dark Shadow Flesh|AK11405|Figures (3rd Gen)|93|44|39|![#5D2C27](https://placehold.co/15x15/5D2C27/5D2C27.png) `#5D2C27`|
 |Dark Shadow Flesh|AK3015|Figures|72|35|29|![#48231D](https://placehold.co/15x15/48231D/48231D.png) `#48231D`|
+|Dark Steel|Ak17067|Quick Gen|94|94|94|![#5E5E5E](https://placehold.co/15x15/5E5E5E/5E5E5E.png) `#5E5E5E`|
 |Dark Tracks|AK722|AFV|63|59|47|![#3F3B2F](https://placehold.co/15x15/3F3B2F/3F3B2F.png) `#3F3B2F`|
 |Dark Tracks|AK722|General|63|59|47|![#3F3B2F](https://placehold.co/15x15/3F3B2F/3F3B2F.png) `#3F3B2F`|
 |Dark Violet -71-|AK3095|Figures|44|34|61|![#2C223D](https://placehold.co/15x15/2C223D/2C223D.png) `#2C223D`|
@@ -221,15 +242,21 @@
 |Deep Sky Blue -78-|AK3077|Figures|51|152|196|![#3398C4](https://placehold.co/15x15/3398C4/3398C4.png) `#3398C4`|
 |Deep Violet|AK11072|Intense (3rd Gen)|116|83|110|![#74536E](https://placehold.co/15x15/74536E/74536E.png) `#74536E`|
 |Deep Yellow|AK11045|Intense (3rd Gen)|253|197|0|![#FDC500](https://placehold.co/15x15/FDC500/FDC500.png) `#FDC500`|
+|Demon Purple|Ak17006|Quick Gen|81|33|91|![#51215B](https://placehold.co/15x15/51215B/51215B.png) `#51215B`|
 |Denison Tan Base|AK11413|Figures (3rd Gen)|143|108|70|![#8F6C46](https://placehold.co/15x15/8F6C46/8F6C46.png) `#8F6C46`|
+|Desert Sand|Ak17079|Quick Gen|173|132|42|![#AD842A](https://placehold.co/15x15/AD842A/AD842A.png) `#AD842A`|
 |Desert Sand Surface Primer|AK11248|Primer (3rd Gen)|253|227|166|![#FDE3A6](https://placehold.co/15x15/FDE3A6/FDE3A6.png) `#FDE3A6`|
 |Desert Uniform Base|AK11440|Figures (3rd Gen)|154|106|21|![#9A6A15](https://placehold.co/15x15/9A6A15/9A6A15.png) `#9A6A15`|
+|Desert Yellow|Ak17063|Quick Gen|127|102|22|![#7F6616](https://placehold.co/15x15/7F6616/7F6616.png) `#7F6616`|
 |Desert Yellow / Desert Uniform Lights -8-|AK3112|Figures|196|155|75|![#C49B4B](https://placehold.co/15x15/C49B4B/C49B4B.png) `#C49B4B`|
+|Dirty Grey|Ak17046|Quick Gen|110|103|75|![#6E674B](https://placehold.co/15x15/6E674B/6E674B.png) `#6E674B`|
 |Dirty Red|AK11095|Standard (3rd Gen)|127|25|13|![#7F190D](https://placehold.co/15x15/7F190D/7F190D.png) `#7F190D`|
 |Dirty Yellow|AK11043|Standard (3rd Gen)|236|167|28|![#ECA71C](https://placehold.co/15x15/ECA71C/ECA71C.png) `#ECA71C`|
+|Dirty Yellow|Ak17007|Quick Gen|242|187|0|![#F2BB00](https://placehold.co/15x15/F2BB00/F2BB00.png) `#F2BB00`|
 |Dot44 Brown Base|AK11408|Figures (3rd Gen)|85|70|49|![#554631](https://placehold.co/15x15/554631/554631.png) `#554631`|
-|Dry Light Mud|AK724|General|172|145|78|![#AC914E](https://placehold.co/15x15/AC914E/AC914E.png) `#AC914E`|
+|Dragon Blood|AK11272|Color Punch (3rd Gen)|54|24|53|![#361835](https://placehold.co/15x15/361835/361835.png) `#361835`|
 |Dry Light Mud|AK724|AFV|172|145|78|![#AC914E](https://placehold.co/15x15/AC914E/AC914E.png) `#AC914E`|
+|Dry Light Mud|AK724|General|172|145|78|![#AC914E](https://placehold.co/15x15/AC914E/AC914E.png) `#AC914E`|
 |Ducat Blue|AK11177|Standard (3rd Gen)|58|136|159|![#3A889F](https://placehold.co/15x15/3A889F/3A889F.png) `#3A889F`|
 |Duck Egg Blue Fs 35622|AK11880|Air (3rd Gen)|195|207|197|![#C3CFC5](https://placehold.co/15x15/C3CFC5/C3CFC5.png) `#C3CFC5`|
 |Dull Dark Green (fs 34092) 17 Ml|AK2106|Air|37|47|36|![#252F24](https://placehold.co/15x15/252F24/252F24.png) `#252F24`|
@@ -248,6 +275,7 @@
 |Dunkelgrau Shadow|AK161|AFV|60|60|58|![#3C3C3A](https://placehold.co/15x15/3C3C3A/3C3C3A.png) `#3C3C3A`|
 |Dunkelgrau Shine|AK166|AFV|168|167|165|![#A8A7A5](https://placehold.co/15x15/A8A7A5/A8A7A5.png) `#A8A7A5`|
 |Dust|AK723|General|171|151|101|![#AB9765](https://placehold.co/15x15/AB9765/AB9765.png) `#AB9765`|
+|Dwarf Flesh|Ak17032|Quick Gen|238|131|53|![#EE8335](https://placehold.co/15x15/EE8335/EE8335.png) `#EE8335`|
 |Emblem Red -30-|AK3126|Figures|158|31|12|![#9E1F0C](https://placehold.co/15x15/9E1F0C/9E1F0C.png) `#9E1F0C`|
 |Emerald|AK11144|Standard (3rd Gen)|3|98|66|![#036242](https://placehold.co/15x15/036242/036242.png) `#036242`|
 |Emerald Metallic Green|AK11204|Metallic (3rd Gen)|33|117|58|![#21753A](https://placehold.co/15x15/21753A/21753A.png) `#21753A`|
@@ -279,13 +307,14 @@
 |FS 36375 Light Ghost Grey|AK2057|Air|164|163|143|![#A4A38F](https://placehold.co/15x15/A4A38F/A4A38F.png) `#A4A38F`|
 |FS 36622 Camouflage Grey|AK2104|Air|161|158|141|![#A19E8D](https://placehold.co/15x15/A19E8D/A19E8D.png) `#A19E8D`|
 |FS 37886 Offwhite|AK2147|Air|238|229|220|![#EEE5DC](https://placehold.co/15x15/EEE5DC/EEE5DC.png) `#EEE5DC`|
-|Faded Green|AK3044|Figures|62|56|42|![#3E382A](https://placehold.co/15x15/3E382A/3E382A.png) `#3E382A`|
 |Faded Green|AK11135|Standard (3rd Gen)|124|136|114|![#7C8872](https://placehold.co/15x15/7C8872/7C8872.png) `#7C8872`|
+|Faded Green|AK3044|Figures|62|56|42|![#3E382A](https://placehold.co/15x15/3E382A/3E382A.png) `#3E382A`|
 |Faded White -3-|AK3029|Figures|231|228|221|![#E7E4DD](https://placehold.co/15x15/E7E4DD/E7E4DD.png) `#E7E4DD`|
 |Faded Yellow -5-|AK3038|Figures|255|175|16|![#FFAF10](https://placehold.co/15x15/FFAF10/FFAF10.png) `#FFAF10`|
 |Field Drab|AK11435|Figures (3rd Gen)|124|88|54|![#7C5836](https://placehold.co/15x15/7C5836/7C5836.png) `#7C5836`|
 |Field Drab (fs30118)|AK11344|AFV (3rd Gen)|88|64|30|![#58401E](https://placehold.co/15x15/58401E/58401E.png) `#58401E`|
 |Field Green Fs 34097|AK11875|Air (3rd Gen)|104|109|42|![#686D2A](https://placehold.co/15x15/686D2A/686D2A.png) `#686D2A`|
+|Field Grey|Ak17072|Quick Gen|79|76|69|![#4F4C45](https://placehold.co/15x15/4F4C45/4F4C45.png) `#4F4C45`|
 |Field Grey Base  1 (green Uniform)|AK11425|Figures (3rd Gen)|66|62|37|![#423E25](https://placehold.co/15x15/423E25/423E25.png) `#423E25`|
 |Field Grey Base  2 (grey Uniform)|AK11423|Figures (3rd Gen)|66|68|55|![#424437](https://placehold.co/15x15/424437/424437.png) `#424437`|
 |Flat Black|AK735|General|43|44|39|![#2B2C27](https://placehold.co/15x15/2B2C27/2B2C27.png) `#2B2C27`|
@@ -294,6 +323,7 @@
 |Fluorescent Magenta|AK11068|Standard (3rd Gen)|255|76|105|![#FF4C69](https://placehold.co/15x15/FF4C69/FF4C69.png) `#FF4C69`|
 |Fluorescent Orange|AK11081|Standard (3rd Gen)|254|81|2|![#FE5102](https://placehold.co/15x15/FE5102/FE5102.png) `#FE5102`|
 |Fluorescent Yellow|AK11049|Standard (3rd Gen)|246|241|1|![#F6F101](https://placehold.co/15x15/F6F101/F6F101.png) `#F6F101`|
+|Forest Green|Ak17021|Quick Gen|74|89|34|![#4A5922](https://placehold.co/15x15/4A5922/4A5922.png) `#4A5922`|
 |Forest Green (fs34079)|AK11346|AFV (3rd Gen)|42|53|23|![#2A3517](https://placehold.co/15x15/2A3517/2A3517.png) `#2A3517`|
 |Foundry Red|AK11203|Metallic (3rd Gen)|197|55|51|![#C53733](https://placehold.co/15x15/C53733/C53733.png) `#C53733`|
 |French Army Desert Sand|AK11363|AFV (3rd Gen)|208|166|108|![#D0A66C](https://placehold.co/15x15/D0A66C/D0A66C.png) `#D0A66C`|
@@ -313,10 +343,12 @@
 |Frog Green|AK11136|Standard (3rd Gen)|151|184|33|![#97B821](https://placehold.co/15x15/97B821/97B821.png) `#97B821`|
 |German Field Grey|AK11154|Standard (3rd Gen)|66|62|35|![#423E23](https://placehold.co/15x15/423E23/423E23.png) `#423E23`|
 |German Grey|AK11025|Standard (3rd Gen)|56|56|48|![#383830](https://placehold.co/15x15/383830/383830.png) `#383830`|
+|German Grey|Ak17071|Quick Gen|63|63|71|![#3F3F47](https://placehold.co/15x15/3F3F47/3F3F47.png) `#3F3F47`|
 |Gilt Metal -85-|AK3036|Figures|176|155|0|![#B09B00](https://placehold.co/15x15/B09B00/B09B00.png) `#B09B00`|
 |Glaze Medium|AK11233|Auxiliary (3rd Gen)|213|213|213|![#D5D5D5](https://placehold.co/15x15/D5D5D5/D5D5D5.png) `#D5D5D5`|
 |Glaze Medium -90-|AK3085|Figures|183|183|183|![#B7B7B7](https://placehold.co/15x15/B7B7B7/B7B7B7.png) `#B7B7B7`|
 |Gloss Medium|AK11235|Auxiliary (3rd Gen)|217|217|217|![#D9D9D9](https://placehold.co/15x15/D9D9D9/D9D9D9.png) `#D9D9D9`|
+|Gold|Ak17065|Quick Gen|219|168|40|![#DBA828](https://placehold.co/15x15/DBA828/DBA828.png) `#DBA828`|
 |Gold|AK11191|Metallic (3rd Gen)|158|104|6|![#9E6806](https://placehold.co/15x15/9E6806/9E6806.png) `#9E6806`|
 |Golden Brown|AK11117|Standard (3rd Gen)|171|118|2|![#AB7602](https://placehold.co/15x15/AB7602/AB7602.png) `#AB7602`|
 |Golden Flesh|AK3052|Figures|213|148|66|![#D59442](https://placehold.co/15x15/D59442/D59442.png) `#D59442`|
@@ -338,14 +370,16 @@
 |Green-brown|AK11126|Standard (3rd Gen)|112|89|35|![#705923](https://placehold.co/15x15/705923/705923.png) `#705923`|
 |Green-grey|AK11132|Standard (3rd Gen)|223|228|188|![#DFE4BC](https://placehold.co/15x15/DFE4BC/DFE4BC.png) `#DFE4BC`|
 |Greenish White|AK11005|Standard (3rd Gen)|228|238|204|![#E4EECC](https://placehold.co/15x15/E4EECC/E4EECC.png) `#E4EECC`|
+|Greenskin Punch|AK11274|Color Punch (3rd Gen)|23|62|38|![#173E26](https://placehold.co/15x15/173E26/173E26.png) `#173E26`|
 |Grey (fs 36081)|AK2105|Air|37|34|29|![#25221D](https://placehold.co/15x15/25221D/25221D.png) `#25221D`|
 |Grey Blue|AK11426|Figures (3rd Gen)|116|120|121|![#747879](https://placehold.co/15x15/747879/747879.png) `#747879`|
 |Grey Blue / Grey Blue / German Grey Uniform Light -62-|AK3146|Figures|100|112|110|![#64706E](https://placehold.co/15x15/64706E/64706E.png) `#64706E`|
 |Grey Brown|AK3005|Figures|77|73|72|![#4D4948](https://placehold.co/15x15/4D4948/4D4948.png) `#4D4948`|
-|Grey Green|AK11016|Standard (3rd Gen)|128|128|100|![#808064](https://placehold.co/15x15/808064/808064.png) `#808064`|
 |Grey Green|AK11424|Figures (3rd Gen)|155|147|82|![#9B9352](https://placehold.co/15x15/9B9352/9B9352.png) `#9B9352`|
+|Grey Green|AK11016|Standard (3rd Gen)|128|128|100|![#808064](https://placehold.co/15x15/808064/808064.png) `#808064`|
 |Grey Green / Filed Grey Lights -68-|AK3143|Figures|120|122|83|![#787A53](https://placehold.co/15x15/787A53/787A53.png) `#787A53`|
 |Grey Primer|AK11241|Primer (3rd Gen)|192|193|197|![#C0C1C5](https://placehold.co/15x15/C0C1C5/C0C1C5.png) `#C0C1C5`|
+|Grey Shadow|Ak17040|Quick Gen|126|109|119|![#7E6D77](https://placehold.co/15x15/7E6D77/7E6D77.png) `#7E6D77`|
 |Grey-blue|AK11165|Standard (3rd Gen)|95|103|114|![#5F6772](https://placehold.co/15x15/5F6772/5F6772.png) `#5F6772`|
 |Grey-blue 1920s-1930s|AK11907|Air (3rd Gen)|154|178|164|![#9AB2A4](https://placehold.co/15x15/9AB2A4/9AB2A4.png) `#9AB2A4`|
 |Grey-brown|AK11125|Standard (3rd Gen)|112|91|60|![#705B3C](https://placehold.co/15x15/705B3C/705B3C.png) `#705B3C`|
@@ -364,6 +398,8 @@
 |Highlight Flesh|AK11403|Figures (3rd Gen)|251|207|162|![#FBCFA2](https://placehold.co/15x15/FBCFA2/FBCFA2.png) `#FBCFA2`|
 |Highlight Flesh|AK3013|Figures|240|176|105|![#F0B069](https://placehold.co/15x15/F0B069/F0B069.png) `#F0B069`|
 |Hull Red|AK11108|Standard (3rd Gen)|56|26|2|![#381A02](https://placehold.co/15x15/381A02/381A02.png) `#381A02`|
+|Human Flesh|Ak17057|Quick Gen|199|143|110|![#C78F6E](https://placehold.co/15x15/C78F6E/C78F6E.png) `#C78F6E`|
+|Ice Blue|Ak17024|Quick Gen|115|193|229|![#73C1E5](https://placehold.co/15x15/73C1E5/73C1E5.png) `#73C1E5`|
 |Ice Yellow|AK11036|Standard (3rd Gen)|254|238|142|![#FEEE8E](https://placehold.co/15x15/FEEE8E/FEEE8E.png) `#FEEE8E`|
 |Idf Early Sand Yellow|AK11354|AFV (3rd Gen)|143|127|75|![#8F7F4B](https://placehold.co/15x15/8F7F4B/8F7F4B.png) `#8F7F4B`|
 |Idf Green|AK793|AFV|82|75|56|![#524B38](https://placehold.co/15x15/524B38/524B38.png) `#524B38`|
@@ -390,6 +426,7 @@
 |Ijn Q1 Anti-glare Blue-black|AK11895|Air (3rd Gen)|27|35|37|![#1B2325](https://placehold.co/15x15/1B2325/1B2325.png) `#1B2325`|
 |Ijn/ija Aotake|AK11898|Air (3rd Gen)|1|94|112|![#015E70](https://placehold.co/15x15/015E70/015E70.png) `#015E70`|
 |Imperial Blue|AK11180|Standard (3rd Gen)|25|33|82|![#192152](https://placehold.co/15x15/192152/192152.png) `#192152`|
+|Infernal Red|Ak17037|Quick Gen|143|40|25|![#8F2819](https://placehold.co/15x15/8F2819/8F2819.png) `#8F2819`|
 |Insignia White Fs 17875|AK11868|Air (3rd Gen)|229|231|218|![#E5E7DA](https://placehold.co/15x15/E5E7DA/E5E7DA.png) `#E5E7DA`|
 |Intense Blue -77-|AK3069|Figures|25|98|143|![#19628F](https://placehold.co/15x15/19628F/19628F.png) `#19628F`|
 |Intense Pink|AK11065|Intense (3rd Gen)|233|116|143|![#E9748F](https://placehold.co/15x15/E9748F/E9748F.png) `#E9748F`|
@@ -403,17 +440,22 @@
 |Ivory -2-|AK3028|Figures|222|242|205|![#DEF2CD](https://placehold.co/15x15/DEF2CD/DEF2CD.png) `#DEF2CD`|
 |J3 Hai-iro (grey)|AK2061|Air|130|135|113|![#828771](https://placehold.co/15x15/828771/828771.png) `#828771`|
 |J3 Sp (amber Grey)|AK2062|Air|128|118|65|![#807641](https://placehold.co/15x15/807641/807641.png) `#807641`|
+|Jade Green|Ak17015|Quick Gen|0|131|97|![#008361](https://placehold.co/15x15/008361/008361.png) `#008361`|
 |Japanese Brown|AK11123|Standard (3rd Gen)|150|109|27|![#966D1B](https://placehold.co/15x15/966D1B/966D1B.png) `#966D1B`|
 |Karekusa Iro (dry Grass)|AK2267|Air|135|120|79|![#87784F](https://placehold.co/15x15/87784F/87784F.png) `#87784F`|
 |Khaki / Splittermuster Base|AK3041|Figures|89|85|58|![#59553A](https://placehold.co/15x15/59553A/59553A.png) `#59553A`|
 |Khaki Green No.3|AK11373|AFV (3rd Gen)|79|66|49|![#4F4231](https://placehold.co/15x15/4F4231/4F4231.png) `#4F4231`|
 |Khaki Green Nº3 (new Service Colour)|AK4035|AFV|65|62|45|![#413E2D](https://placehold.co/15x15/413E2D/413E2D.png) `#413E2D`|
 |Ki Midori Iro (yellow-green)|AK2266|Air|118|111|39|![#766F27](https://placehold.co/15x15/766F27/766F27.png) `#766F27`|
-|Laf Green|AK795|AFV|51|54|45|![#33362D](https://placehold.co/15x15/33362D/33362D.png) `#33362D`|
+|King Purple|AK11271|Color Punch (3rd Gen)|30|31|60|![#1E1F3C](https://placehold.co/15x15/1E1F3C/1E1F3C.png) `#1E1F3C`|
 |Laf Green|AK11357|AFV (3rd Gen)|46|48|34|![#2E3022](https://placehold.co/15x15/2E3022/2E3022.png) `#2E3022`|
+|Laf Green|AK795|AFV|51|54|45|![#33362D](https://placehold.co/15x15/33362D/33362D.png) `#33362D`|
 |Laser Magenta|AK11066|Standard (3rd Gen)|107|16|47|![#6B102F](https://placehold.co/15x15/6B102F/6B102F.png) `#6B102F`|
 |Laser Yellow|AK11048|Standard (3rd Gen)|245|239|43|![#F5EF2B](https://placehold.co/15x15/F5EF2B/F5EF2B.png) `#F5EF2B`|
+|Lavender|Ak17004|Quick Gen|123|81|157|![#7B519D](https://placehold.co/15x15/7B519D/7B519D.png) `#7B519D`|
 |Lead Grey|AK11023|Standard (3rd Gen)|70|71|65|![#464741](https://placehold.co/15x15/464741/464741.png) `#464741`|
+|Leaf Green|Ak17020|Quick Gen|127|125|48|![#7F7D30](https://placehold.co/15x15/7F7D30/7F7D30.png) `#7F7D30`|
+|Leather|Ak17053|Quick Gen|105|58|32|![#693A20](https://placehold.co/15x15/693A20/693A20.png) `#693A20`|
 |Leather Brown|AK11110|Standard (3rd Gen)|70|49|30|![#46311E](https://placehold.co/15x15/46311E/46311E.png) `#46311E`|
 |Lemon Yellow|AK11047|Standard (3rd Gen)|255|225|33|![#FFE121](https://placehold.co/15x15/FFE121/FFE121.png) `#FFE121`|
 |Light Blue -79-|AK3078|Figures|126|195|224|![#7EC3E0](https://placehold.co/15x15/7EC3E0/7EC3E0.png) `#7EC3E0`|
@@ -423,8 +465,8 @@
 |Light Flesh|AK11050|Standard (3rd Gen)|255|223|182|![#FFDFB6](https://placehold.co/15x15/FFDFB6/FFDFB6.png) `#FFDFB6`|
 |Light Flesh -16-|AK3012|Figures|173|116|73|![#AD7449](https://placehold.co/15x15/AD7449/AD7449.png) `#AD7449`|
 |Light Ghost Grey Fs 36375|AK11888|Air (3rd Gen)|156|165|172|![#9CA5AC](https://placehold.co/15x15/9CA5AC/9CA5AC.png) `#9CA5AC`|
-|Light Green|AK11141|Standard (3rd Gen)|89|146|43|![#59922B](https://placehold.co/15x15/59922B/59922B.png) `#59922B`|
 |Light Green|AK3024|Figures|119|143|57|![#778F39](https://placehold.co/15x15/778F39/778F39.png) `#778F39`|
+|Light Green|AK11141|Standard (3rd Gen)|89|146|43|![#59922B](https://placehold.co/15x15/59922B/59922B.png) `#59922B`|
 |Light Green|AK11411|Figures (3rd Gen)|120|142|67|![#788E43](https://placehold.co/15x15/788E43/788E43.png) `#788E43`|
 |Light Green Nº5|AK4214|AFV|74|74|38|![#4A4A26](https://placehold.co/15x15/4A4A26/4A4A26.png) `#4A4A26`|
 |Light Green Uniform|AK11428|Figures (3rd Gen)|87|95|44|![#575F2C](https://placehold.co/15x15/575F2C/575F2C.png) `#575F2C`|
@@ -433,22 +475,25 @@
 |Light Grey 5 L|AK5006|Naval|196|199|180|![#C4C7B4](https://placehold.co/15x15/C4C7B4/C4C7B4.png) `#C4C7B4`|
 |Light Grey Brown|AK786|General|180|162|112|![#B4A270](https://placehold.co/15x15/B4A270/B4A270.png) `#B4A270`|
 |Light Grey Fs 36495|AK11889|Air (3rd Gen)|195|199|198|![#C3C7C6](https://placehold.co/15x15/C3C7C6/C3C7C6.png) `#C3C7C6`|
+|Light Grey Shadow|Ak17039|Quick Gen|184|163|180|![#B8A3B4](https://placehold.co/15x15/B8A3B4/B8A3B4.png) `#B8A3B4`|
 |Light Gull Grey Fs 16440|AK11866|Air (3rd Gen)|173|173|163|![#ADADA3](https://placehold.co/15x15/ADADA3/ADADA3.png) `#ADADA3`|
+|Light Leather|Ak17060|Quick Gen|142|75|22|![#8E4B16](https://placehold.co/15x15/8E4B16/8E4B16.png) `#8E4B16`|
 |Light Orange|AK11077|Standard (3rd Gen)|240|122|60|![#F07A3C](https://placehold.co/15x15/F07A3C/F07A3C.png) `#F07A3C`|
 |Light Prussian Blue|AK11186|Standard (3rd Gen)|19|42|56|![#132A38](https://placehold.co/15x15/132A38/132A38.png) `#132A38`|
 |Light Red -33-|AK3057|Figures|246|85|57|![#F65539](https://placehold.co/15x15/F65539/F65539.png) `#F65539`|
 |Light Rust|AK706|AFV|190|120|69|![#BE7845](https://placehold.co/15x15/BE7845/BE7845.png) `#BE7845`|
-|Light Rust|AK11105|Standard (3rd Gen)|219|86|21|![#DB5615](https://placehold.co/15x15/DB5615/DB5615.png) `#DB5615`|
 |Light Rust|AK706|General|190|120|69|![#BE7845](https://placehold.co/15x15/BE7845/BE7845.png) `#BE7845`|
+|Light Rust|AK11105|Standard (3rd Gen)|219|86|21|![#DB5615](https://placehold.co/15x15/DB5615/DB5615.png) `#DB5615`|
 |Light Sand|AK3033|Figures|187|159|109|![#BB9F6D](https://placehold.co/15x15/BB9F6D/BB9F6D.png) `#BB9F6D`|
 |Light Stone No.61|AK11377|AFV (3rd Gen)|209|179|89|![#D1B359](https://placehold.co/15x15/D1B359/D1B359.png) `#D1B359`|
+|Light Yellow|Ak17014|Quick Gen|253|239|114|![#FDEF72](https://placehold.co/15x15/FDEF72/FDEF72.png) `#FDEF72`|
 |Light Yellow Green|AK4144|AFV|109|116|65|![#6D7441](https://placehold.co/15x15/6D7441/6D7441.png) `#6D7441`|
 |Lilac|AK11071|Standard (3rd Gen)|101|96|116|![#656074](https://placehold.co/15x15/656074/656074.png) `#656074`|
 |Lime Green|AK11137|Standard (3rd Gen)|129|159|29|![#819F1D](https://placehold.co/15x15/819F1D/819F1D.png) `#819F1D`|
 |Lizard Green|AK11145|Standard (3rd Gen)|23|90|49|![#175A31](https://placehold.co/15x15/175A31/175A31.png) `#175A31`|
 |Luminous Flesh|AK11051|Standard (3rd Gen)|237|193|128|![#EDC180](https://placehold.co/15x15/EDC180/EDC180.png) `#EDC180`|
-|Luminous Green|AK11225|Ink (3rd Gen)|115|183|44|![#73B72C](https://placehold.co/15x15/73B72C/73B72C.png) `#73B72C`|
 |Luminous Green|AK11128|Standard (3rd Gen)|205|215|66|![#CDD742](https://placehold.co/15x15/CDD742/CDD742.png) `#CDD742`|
+|Luminous Green|AK11225|Ink (3rd Gen)|115|183|44|![#73B72C](https://placehold.co/15x15/73B72C/73B72C.png) `#73B72C`|
 |Luminous Orange|AK11082|Standard (3rd Gen)|241|135|0|![#F18700](https://placehold.co/15x15/F18700/F18700.png) `#F18700`|
 |M-485 Blue Gray|AK2232|Air|107|126|133|![#6B7E85](https://placehold.co/15x15/6B7E85/6B7E85.png) `#6B7E85`|
 |M-485 Blue-grey|AK11865|Air (3rd Gen)|112|132|139|![#70848B](https://placehold.co/15x15/70848B/70848B.png) `#70848B`|
@@ -458,19 +503,21 @@
 |MS3 Medium Green Grey|AK5046|Naval|107|111|96|![#6B6F60](https://placehold.co/15x15/6B6F60/6B6F60.png) `#6B6F60`|
 |Magenta|AK11067|Standard (3rd Gen)|177|50|95|![#B1325F](https://placehold.co/15x15/B1325F/B1325F.png) `#B1325F`|
 |Mahogany Brown|AK11106|Standard (3rd Gen)|98|42|5|![#622A05](https://placehold.co/15x15/622A05/622A05.png) `#622A05`|
-|Matt Red|AK4003|AFV|135|58|42|![#873A2A](https://placehold.co/15x15/873A2A/873A2A.png) `#873A2A`|
 |Matt Red|AK11092|Standard (3rd Gen)|181|49|28|![#B5311C](https://placehold.co/15x15/B5311C/B5311C.png) `#B5311C`|
+|Matt Red|AK4003|AFV|135|58|42|![#873A2A](https://placehold.co/15x15/873A2A/873A2A.png) `#873A2A`|
 |Matte Medium|AK11234|Auxiliary (3rd Gen)|175|175|175|![#AFAFAF](https://placehold.co/15x15/AFAFAF/AFAFAF.png) `#AFAFAF`|
 |Medium Blue|AK11184|Standard (3rd Gen)|22|58|72|![#163A48](https://placehold.co/15x15/163A48/163A48.png) `#163A48`|
 |Medium Brown|AK788|General|105|80|50|![#695032](https://placehold.co/15x15/695032/695032.png) `#695032`|
 |Medium Brown|AK788|AFV|105|80|50|![#695032](https://placehold.co/15x15/695032/695032.png) `#695032`|
 |Medium Flesh Tone|AK11054|Standard (3rd Gen)|201|130|48|![#C98230](https://placehold.co/15x15/C98230/C98230.png) `#C98230`|
+|Medium For Quick Gen Paints (18ml)|Ak17080|Quick Gen|255|255|255|![#FFFFFF](https://placehold.co/15x15/FFFFFF/FFFFFF.png) `#FFFFFF`|
+|Medium For Quick Gen Paints (60ml)|Ak17081|Quick Gen|255|255|255|![#FFFFFF](https://placehold.co/15x15/FFFFFF/FFFFFF.png) `#FFFFFF`|
 |Medium Green|AK3025|Figures|65|70|47|![#41462F](https://placehold.co/15x15/41462F/41462F.png) `#41462F`|
 |Medium Green|AK11412|Figures (3rd Gen)|43|59|30|![#2B3B1E](https://placehold.co/15x15/2B3B1E/2B3B1E.png) `#2B3B1E`|
 |Medium Green 42|AK11861|Air (3rd Gen)|70|82|62|![#46523E](https://placehold.co/15x15/46523E/46523E.png) `#46523E`|
 |Medium Green 42|AK2202|Air|75|84|67|![#4B5443](https://placehold.co/15x15/4B5443/4B5443.png) `#4B5443`|
-|Medium Grey|AK11010|Standard (3rd Gen)|182|184|163|![#B6B8A3](https://placehold.co/15x15/B6B8A3/B6B8A3.png) `#B6B8A3`|
 |Medium Grey|AK787|General|144|126|90|![#907E5A](https://placehold.co/15x15/907E5A/907E5A.png) `#907E5A`|
+|Medium Grey|AK11010|Standard (3rd Gen)|182|184|163|![#B6B8A3](https://placehold.co/15x15/B6B8A3/B6B8A3.png) `#B6B8A3`|
 |Medium Grey / German Grey Uniform -58-|AK3145|Figures|42|52|54|![#2A3436](https://placehold.co/15x15/2A3436/2A3436.png) `#2A3436`|
 |Medium Grey Fs 36270|AK11886|Air (3rd Gen)|132|137|140|![#84898C](https://placehold.co/15x15/84898C/84898C.png) `#84898C`|
 |Medium Gunship Grey Fs 36118|AK11881|Air (3rd Gen)|93|97|106|![#5D616A](https://placehold.co/15x15/5D616A/5D616A.png) `#5D616A`|
@@ -478,15 +525,16 @@
 |Medium Orange|AK11078|Standard (3rd Gen)|250|104|44|![#FA682C](https://placehold.co/15x15/FA682C/FA682C.png) `#FA682C`|
 |Medium Red Brown / Waffen Spring/ Summer Base -18-|AK3061|Figures|87|69|57|![#574539](https://placehold.co/15x15/574539/574539.png) `#574539`|
 |Medium Rust|AK11103|Standard (3rd Gen)|156|75|48|![#9C4B30](https://placehold.co/15x15/9C4B30/9C4B30.png) `#9C4B30`|
-|Medium Rust|AK707|AFV|145|85|51|![#915533](https://placehold.co/15x15/915533/915533.png) `#915533`|
 |Medium Rust|AK707|General|145|85|51|![#915533](https://placehold.co/15x15/915533/915533.png) `#915533`|
+|Medium Rust|AK707|AFV|145|85|51|![#915533](https://placehold.co/15x15/915533/915533.png) `#915533`|
 |Medium Sand|AK11034|Standard (3rd Gen)|204|155|53|![#CC9B35](https://placehold.co/15x15/CC9B35/CC9B35.png) `#CC9B35`|
 |Medium Sea Grey|AK11014|Standard (3rd Gen)|161|155|129|![#A19B81](https://placehold.co/15x15/A19B81/A19B81.png) `#A19B81`|
 |Merdc Sand (fs30277)|AK11343|AFV (3rd Gen)|134|110|72|![#866E48](https://placehold.co/15x15/866E48/866E48.png) `#866E48`|
 |Metal Medium|AK11232|Auxiliary (3rd Gen)|224|224|224|![#E0E0E0](https://placehold.co/15x15/E0E0E0/E0E0E0.png) `#E0E0E0`|
 |Metallic Blue|AK11199|Metallic (3rd Gen)|130|156|153|![#829C99](https://placehold.co/15x15/829C99/829C99.png) `#829C99`|
-|Middle Grey|AK785|AFV|139|139|129|![#8B8B81](https://placehold.co/15x15/8B8B81/8B8B81.png) `#8B8B81`|
+|Metallic Green|AK11205|Metallic (3rd Gen)|132|166|148|![#84A694](https://placehold.co/15x15/84A694/84A694.png) `#84A694`|
 |Middle Grey|AK785|General|139|139|129|![#8B8B81](https://placehold.co/15x15/8B8B81/8B8B81.png) `#8B8B81`|
+|Middle Grey|AK785|AFV|139|139|129|![#8B8B81](https://placehold.co/15x15/8B8B81/8B8B81.png) `#8B8B81`|
 |Middle Stone|AK11124|Standard (3rd Gen)|139|112|41|![#8B7029](https://placehold.co/15x15/8B7029/8B7029.png) `#8B7029`|
 |Midori Iro (green)|AK2264|Air|48|67|39|![#304327](https://placehold.co/15x15/304327/304327.png) `#304327`|
 |Mig-25/mig-31 Grey|AK11920|Air (3rd Gen)|191|192|187|![#BFC0BB](https://placehold.co/15x15/BFC0BB/BFC0BB.png) `#BFC0BB`|
@@ -497,19 +545,23 @@
 |Mud Brown|AK11120|Standard (3rd Gen)|112|83|49|![#705331](https://placehold.co/15x15/705331/705331.png) `#705331`|
 |Mustard Yellow|AK11366|AFV (3rd Gen)|203|152|47|![#CB982F](https://placehold.co/15x15/CB982F/CB982F.png) `#CB982F`|
 |Mustard Yellow|AK4132|AFV|192|159|64|![#C09F40](https://placehold.co/15x15/C09F40/C09F40.png) `#C09F40`|
-|Nato Black|AK799|AFV|47|43|44|![#2F2B2C](https://placehold.co/15x15/2F2B2C/2F2B2C.png) `#2F2B2C`|
 |Nato Black|AK11360|AFV (3rd Gen)|38|36|37|![#262425](https://placehold.co/15x15/262425/262425.png) `#262425`|
+|Nato Black|AK799|AFV|47|43|44|![#2F2B2C](https://placehold.co/15x15/2F2B2C/2F2B2C.png) `#2F2B2C`|
 |Nato Brown|AK11359|AFV (3rd Gen)|73|51|37|![#493325](https://placehold.co/15x15/493325/493325.png) `#493325`|
 |Nato Brown|AK797|AFV|101|73|49|![#654931](https://placehold.co/15x15/654931/654931.png) `#654931`|
-|Nato Green|AK796|AFV|69|71|58|![#45473A](https://placehold.co/15x15/45473A/45473A.png) `#45473A`|
 |Nato Green|AK11358|AFV (3rd Gen)|43|63|38|![#2B3F26](https://placehold.co/15x15/2B3F26/2B3F26.png) `#2B3F26`|
+|Nato Green|AK796|AFV|69|71|58|![#45473A](https://placehold.co/15x15/45473A/45473A.png) `#45473A`|
 |Natural Steel|AK11210|Metallic (3rd Gen)|167|166|161|![#A7A6A1](https://placehold.co/15x15/A7A6A1/A7A6A1.png) `#A7A6A1`|
 |Navy Blue 5 N|AK5004|Naval|51|52|56|![#333438](https://placehold.co/15x15/333438/333438.png) `#333438`|
+|Necromancer Purple|Ak17005|Quick Gen|98|69|149|![#624595](https://placehold.co/15x15/624595/624595.png) `#624595`|
 |Neutral Grey|AK11018|Standard (3rd Gen)|105|110|104|![#696E68](https://placehold.co/15x15/696E68/696E68.png) `#696E68`|
 |Neutral Grey 43|AK2203|Air|105|110|114|![#696E72](https://placehold.co/15x15/696E72/696E72.png) `#696E72`|
 |Neutral Grey 43|AK11862|Air (3rd Gen)|106|107|102|![#6A6B66](https://placehold.co/15x15/6A6B66/6A6B66.png) `#6A6B66`|
 |New Iraqi Army Sand|AK11361|AFV (3rd Gen)|216|188|125|![#D8BC7D](https://placehold.co/15x15/D8BC7D/D8BC7D.png) `#D8BC7D`|
 |New Iraqui Army Sand|AK725|AFV|204|178|119|![#CCB277](https://placehold.co/15x15/CCB277/CCB277.png) `#CCB277`|
+|Night Black|Ak17052|Quick Gen|54|51|68|![#363344](https://placehold.co/15x15/363344/363344.png) `#363344`|
+|Night Blood|Ak17038|Quick Gen|103|35|32|![#672320](https://placehold.co/15x15/672320/672320.png) `#672320`|
+|Night Blue|Ak17025|Quick Gen|12|74|111|![#0C4A6F](https://placehold.co/15x15/0C4A6F/0C4A6F.png) `#0C4A6F`|
 |Night Blue|AK11228|Ink (3rd Gen)|11|28|38|![#0B1C26](https://placehold.co/15x15/0B1C26/0B1C26.png) `#0B1C26`|
 |Nº1 Light Green (fs34151)|AK11335|AFV (3rd Gen)|95|98|31|![#5F621F](https://placehold.co/15x15/5F621F/5F621F.png) `#5F621F`|
 |Nº13 Desert Sand|AK4224|AFV|151|131|107|![#97836B](https://placehold.co/15x15/97836B/97836B.png) `#97836B`|
@@ -529,14 +581,16 @@
 |Ocher Khaki / M-44 Uniform Green Ocher Khaki -24-|AK3072|Figures|202|156|36|![#CA9C24](https://placehold.co/15x15/CA9C24/CA9C24.png) `#CA9C24`|
 |Ocher Orange|AK11099|Standard (3rd Gen)|245|167|95|![#F5A75F](https://placehold.co/15x15/F5A75F/F5A75F.png) `#F5A75F`|
 |Ochre|AK11118|Standard (3rd Gen)|199|147|45|![#C7932D](https://placehold.co/15x15/C7932D/C7932D.png) `#C7932D`|
+|Ochre Green|Ak17075|Quick Gen|133|94|19|![#855E13](https://placehold.co/15x15/855E13/855E13.png) `#855E13`|
 |Offwhite|AK11002|Standard (3rd Gen)|235|235|225|![#EBEBE1](https://placehold.co/15x15/EBEBE1/EBEBE1.png) `#EBEBE1`|
 |Ohryuko Nana Go Shoru (olive Brown)|AK2263|Air|78|71|42|![#4E472A](https://placehold.co/15x15/4E472A/4E472A.png) `#4E472A`|
 |Oif & Oef – US Vehicles Base|AK122|AFV|184|161|120|![#B8A178](https://placehold.co/15x15/B8A178/B8A178.png) `#B8A178`|
 |Oily Steel|AK11211|Metallic (3rd Gen)|167|164|145|![#A7A491](https://placehold.co/15x15/A7A491/A7A491.png) `#A7A491`|
 |Old Gold|AK11192|Metallic (3rd Gen)|184|148|2|![#B89402](https://placehold.co/15x15/B89402/B89402.png) `#B89402`|
+|Old Gold|Ak17068|Quick Gen|240|206|116|![#F0CE74](https://placehold.co/15x15/F0CE74/F0CE74.png) `#F0CE74`|
 |Old Rose|AK11062|Standard (3rd Gen)|254|150|121|![#FE9679](https://placehold.co/15x15/FE9679/FE9679.png) `#FE9679`|
-|Old Rust|AK709|General|77|56|39|![#4D3827](https://placehold.co/15x15/4D3827/4D3827.png) `#4D3827`|
 |Old Rust|AK709|AFV|77|56|39|![#4D3827](https://placehold.co/15x15/4D3827/4D3827.png) `#4D3827`|
+|Old Rust|AK709|General|77|56|39|![#4D3827](https://placehold.co/15x15/4D3827/4D3827.png) `#4D3827`|
 |Olive Drab Base|AK134|AFV|85|80|50|![#555032](https://placehold.co/15x15/555032/555032.png) `#555032`|
 |Olive Drab Base|AK11334|AFV (3rd Gen)|88|84|46|![#58542E](https://placehold.co/15x15/58542E/58542E.png) `#58542E`|
 |Olive Drab Dark Base|AK133|AFV|74|72|51|![#4A4833](https://placehold.co/15x15/4A4833/4A4833.png) `#4A4833`|
@@ -547,18 +601,21 @@
 |Olive Drab Shadow|AK132|AFV|61|60|42|![#3D3C2A](https://placehold.co/15x15/3D3C2A/3D3C2A.png) `#3D3C2A`|
 |Olive Drab Shine|AK137|AFV|135|122|77|![#877A4D](https://placehold.co/15x15/877A4D/877A4D.png) `#877A4D`|
 |Olive Drab Surface Primer|AK11249|Primer (3rd Gen)|101|82|56|![#655238](https://placehold.co/15x15/655238/655238.png) `#655238`|
-|Olive Green|AK4146|AFV|74|74|50|![#4A4A32](https://placehold.co/15x15/4A4A32/4A4A32.png) `#4A4A32`|
 |Olive Green|AK11147|Standard (3rd Gen)|75|95|32|![#4B5F20](https://placehold.co/15x15/4B5F20/4B5F20.png) `#4B5F20`|
+|Olive Green|AK4146|AFV|74|74|50|![#4A4A32](https://placehold.co/15x15/4A4A32/4A4A32.png) `#4A4A32`|
 |Olive Green / Green Uniform Lights -66-|AK3115|Figures|99|96|51|![#636033](https://placehold.co/15x15/636033/636033.png) `#636033`|
 |Olive Grey / Field Grey Base -55-|AK3141|Figures|72|69|52|![#484534](https://placehold.co/15x15/484534/484534.png) `#484534`|
 |Olivgrün Base|AK172|AFV|95|117|55|![#5F7537](https://placehold.co/15x15/5F7537/5F7537.png) `#5F7537`|
 |Olivgrün Light|AK173|AFV|132|149|71|![#849547](https://placehold.co/15x15/849547/849547.png) `#849547`|
 |Olivgrün Shadow|AK171|AFV|74|79|57|![#4A4F39](https://placehold.co/15x15/4A4F39/4A4F39.png) `#4A4F39`|
+|Orange|Ak17033|Quick Gen|232|100|28|![#E8641C](https://placehold.co/15x15/E8641C/E8641C.png) `#E8641C`|
 |Orange / Strong Ochre|AK3032|Figures|252|108|22|![#FC6C16](https://placehold.co/15x15/FC6C16/FC6C16.png) `#FC6C16`|
-|Orange Brown|AK4142|AFV|168|119|60|![#A8773C](https://placehold.co/15x15/A8773C/A8773C.png) `#A8773C`|
 |Orange Brown|AK11101|Standard (3rd Gen)|177|88|30|![#B1581E](https://placehold.co/15x15/B1581E/B1581E.png) `#B1581E`|
-|Orange Tan|AK3022|Figures|204|134|74|![#CC864A](https://placehold.co/15x15/CC864A/CC864A.png) `#CC864A`|
+|Orange Brown|AK4142|AFV|168|119|60|![#A8773C](https://placehold.co/15x15/A8773C/A8773C.png) `#A8773C`|
+|Orange Brown|Ak17054|Quick Gen|142|77|23|![#8E4D17](https://placehold.co/15x15/8E4D17/8E4D17.png) `#8E4D17`|
 |Orange Tan|AK11409|Figures (3rd Gen)|202|139|72|![#CA8B48](https://placehold.co/15x15/CA8B48/CA8B48.png) `#CA8B48`|
+|Orange Tan|AK3022|Figures|204|134|74|![#CC864A](https://placehold.co/15x15/CC864A/CC864A.png) `#CC864A`|
+|Orc Flesh|Ak17023|Quick Gen|9|123|53|![#097B35](https://placehold.co/15x15/097B35/097B35.png) `#097B35`|
 |Oxford|AK11188|Standard (3rd Gen)|53|57|66|![#353942](https://placehold.co/15x15/353942/353942.png) `#353942`|
 |Pale Blue|AK11161|Standard (3rd Gen)|180|196|183|![#B4C4B7](https://placehold.co/15x15/B4C4B7/B4C4B7.png) `#B4C4B7`|
 |Pale Grey|AK4133|AFV|116|133|125|![#74857D](https://placehold.co/15x15/74857D/74857D.png) `#74857D`|
@@ -575,13 +632,14 @@
 |Pastel Yellow|AK11037|Pastel (3rd Gen)|253|218|118|![#FDDA76](https://placehold.co/15x15/FDDA76/FDDA76.png) `#FDDA76`|
 |Pb20 Dark Blue|AK5043|Naval|27|31|42|![#1B1F2A](https://placehold.co/15x15/1B1F2A/1B1F2A.png) `#1B1F2A`|
 |Pc10 Early|AK2281|Air|64|61|44|![#403D2C](https://placehold.co/15x15/403D2C/403D2C.png) `#403D2C`|
-|Pc10 Late|AK11809|Air (3rd Gen)|60|65|42|![#3C412A](https://placehold.co/15x15/3C412A/3C412A.png) `#3C412A`|
 |Pc10 Late|AK2282|Air|54|54|42|![#36362A](https://placehold.co/15x15/36362A/36362A.png) `#36362A`|
-|Pc12|AK2283|Air|62|53|44|![#3E352C](https://placehold.co/15x15/3E352C/3E352C.png) `#3E352C`|
+|Pc10 Late|AK11809|Air (3rd Gen)|60|65|42|![#3C412A](https://placehold.co/15x15/3C412A/3C412A.png) `#3C412A`|
 |Pc12|AK11810|Air (3rd Gen)|62|53|44|![#3E352C](https://placehold.co/15x15/3E352C/3E352C.png) `#3E352C`|
+|Pc12|AK2283|Air|62|53|44|![#3E352C](https://placehold.co/15x15/3E352C/3E352C.png) `#3E352C`|
 |Pearl|AK11206|Metallic (3rd Gen)|245|239|213|![#F5EFD5](https://placehold.co/15x15/F5EFD5/F5EFD5.png) `#F5EFD5`|
 |Penetrating Red|AK11227|Ink (3rd Gen)|182|64|38|![#B64026](https://placehold.co/15x15/B64026/B64026.png) `#B64026`|
 |Periscope Shade|AK4004|AFV|40|46|44|![#282E2C](https://placehold.co/15x15/282E2C/282E2C.png) `#282E2C`|
+|Pink Flesh|Ak17002|Quick Gen|215|92|157|![#D75C9D](https://placehold.co/15x15/D75C9D/D75C9D.png) `#D75C9D`|
 |Pistachio|AK11130|Standard (3rd Gen)|220|210|37|![#DCD225](https://placehold.co/15x15/DCD225/DCD225.png) `#DCD225`|
 |Pla Cool Blue White|AK4255|AFV|182|212|204|![#B6D4CC](https://placehold.co/15x15/B6D4CC/B6D4CC.png) `#B6D4CC`|
 |Pla Dark Blue|AK4251|AFV|48|66|70|![#304246](https://placehold.co/15x15/304246/304246.png) `#304246`|
@@ -589,14 +647,19 @@
 |Pla Intermediate Blue|AK4253|AFV|40|90|117|![#285A75](https://placehold.co/15x15/285A75/285A75.png) `#285A75`|
 |Pla Light Blue|AK4254|AFV|147|219|234|![#93DBEA](https://placehold.co/15x15/93DBEA/93DBEA.png) `#93DBEA`|
 |Pla Sea Blue|AK4252|AFV|29|41|65|![#1D2941](https://placehold.co/15x15/1D2941/1D2941.png) `#1D2941`|
+|Plague Yellow|Ak17013|Quick Gen|245|195|0|![#F5C300](https://placehold.co/15x15/F5C300/F5C300.png) `#F5C300`|
 |Polizei / Waffen Ss Grün|AK756|AFV|70|86|76|![#46564C](https://placehold.co/15x15/46564C/46564C.png) `#46564C`|
 |Portland Stone No.64|AK11378|AFV (3rd Gen)|241|223|161|![#F1DFA1](https://placehold.co/15x15/F1DFA1/F1DFA1.png) `#F1DFA1`|
+|Power Blue|Ak17026|Quick Gen|0|76|138|![#004C8A](https://placehold.co/15x15/004C8A/004C8A.png) `#004C8A`|
 |Protective Green|AK750|AFV|67|73|59|![#43493B](https://placehold.co/15x15/43493B/43493B.png) `#43493B`|
 |Protective Green 1920s-1930s|AK11371|AFV (3rd Gen)|36|54|30|![#24361E](https://placehold.co/15x15/24361E/24361E.png) `#24361E`|
 |Prussian Blue / Blue Tank Crew Lights -74-|AK3124|Figures|44|61|77|![#2C3D4D](https://placehold.co/15x15/2C3D4D/2C3D4D.png) `#2C3D4D`|
 |Pure Black -84-|AK3084|Figures|0|0|0|![#000000](https://placehold.co/15x15/000000/000000.png) `#000000`|
+|Purple|AK11073|Standard (3rd Gen)|81|56|81|![#513851](https://placehold.co/15x15/513851/513851.png) `#513851`|
 |Purple|AK11224|Ink (3rd Gen)|180|124|137|![#B47C89](https://placehold.co/15x15/B47C89/B47C89.png) `#B47C89`|
+|Purple Flesh|Ak17003|Quick Gen|129|28|98|![#811C62](https://placehold.co/15x15/811C62/811C62.png) `#811C62`|
 |Purulent Yellow|AK11039|Standard (3rd Gen)|235|208|59|![#EBD03B](https://placehold.co/15x15/EBD03B/EBD03B.png) `#EBD03B`|
+|Putrid White|Ak17055|Quick Gen|137|124|28|![#897C1C](https://placehold.co/15x15/897C1C/897C1C.png) `#897C1C`|
 |Q1 Anti-glare Blue-blacl|AK2066|Air|21|23|22|![#151716](https://placehold.co/15x15/151716/151716.png) `#151716`|
 |RAL 2005 Luminous Orange (leuchtorange)|AK2171|Air|218|127|13|![#DA7F0D](https://placehold.co/15x15/DA7F0D/DA7F0D.png) `#DA7F0D`|
 |RAL 5008 Grey-blue (graublau)|AK2162|Air|41|58|66|![#293A42](https://placehold.co/15x15/293A42/293A42.png) `#293A42`|
@@ -660,8 +723,8 @@
 |Raf Camouflage Beige (hemp) Bs381c/389|AK11856|Air (3rd Gen)|156|148|127|![#9C947F](https://placehold.co/15x15/9C947F/9C947F.png) `#9C947F`|
 |Raf Cockpit Grey-green|AK11847|Air (3rd Gen)|114|128|103|![#728067](https://placehold.co/15x15/728067/728067.png) `#728067`|
 |Raf Dark Camouflage Grey Bs381c/629|AK11855|Air (3rd Gen)|114|121|127|![#72797F](https://placehold.co/15x15/72797F/72797F.png) `#72797F`|
-|Raf Dark Earth|AK2012|Air|74|65|50|![#4A4132](https://placehold.co/15x15/4A4132/4A4132.png) `#4A4132`|
 |Raf Dark Earth|AK11841|Air (3rd Gen)|113|86|59|![#71563B](https://placehold.co/15x15/71563B/71563B.png) `#71563B`|
+|Raf Dark Earth|AK2012|Air|74|65|50|![#4A4132](https://placehold.co/15x15/4A4132/4A4132.png) `#4A4132`|
 |Raf Dark Green|AK2011|Air|46|46|38|![#2E2E26](https://placehold.co/15x15/2E2E26/2E2E26.png) `#2E2E26`|
 |Raf Dark Green|AK11840|Air (3rd Gen)|86|86|76|![#56564C](https://placehold.co/15x15/56564C/56564C.png) `#56564C`|
 |Raf Dark Sea Grey Bs381c/638|AK11851|Air (3rd Gen)|103|106|111|![#676A6F](https://placehold.co/15x15/676A6F/676A6F.png) `#676A6F`|
@@ -702,8 +765,8 @@
 |Ral 8031 F9 Sandbraun|AK11326|AFV (3rd Gen)|163|120|65|![#A37841](https://placehold.co/15x15/A37841/A37841.png) `#A37841`|
 |Red / Vermilion Cadmium Red.|AK3048|Figures|227|42|24|![#E32A18](https://placehold.co/15x15/E32A18/E32A18.png) `#E32A18`|
 |Red Acrylic Color|AK740|General|190|67|49|![#BE4331](https://placehold.co/15x15/BE4331/BE4331.png) `#BE4331`|
-|Red Brown|AK4143|AFV|66|51|44|![#42332C](https://placehold.co/15x15/42332C/42332C.png) `#42332C`|
 |Red Brown|AK11434|Figures (3rd Gen)|122|66|49|![#7A4231](https://placehold.co/15x15/7A4231/7A4231.png) `#7A4231`|
+|Red Brown|AK4143|AFV|66|51|44|![#42332C](https://placehold.co/15x15/42332C/42332C.png) `#42332C`|
 |Red Brown / Red Brown Leather -19-|AK3073|Figures|142|49|31|![#8E311F](https://placehold.co/15x15/8E311F/8E311F.png) `#8E311F`|
 |Red Primer Base|AK127|AFV|79|57|46|![#4F392E](https://placehold.co/15x15/4F392E/4F392E.png) `#4F392E`|
 |Red Primer Dark Base|AK126|AFV|67|52|47|![#43342F](https://placehold.co/15x15/43342F/43342F.png) `#43342F`|
@@ -713,7 +776,9 @@
 |Red Primer Shine|AK130|AFV|172|114|74|![#AC724A](https://placehold.co/15x15/AC724A/AC724A.png) `#AC724A`|
 |Reddish Black|AK11406|Figures (3rd Gen)|60|34|33|![#3C2221](https://placehold.co/15x15/3C2221/3C2221.png) `#3C2221`|
 |Reddish Black|AK3016|Figures|61|40|35|![#3D2823](https://placehold.co/15x15/3D2823/3D2823.png) `#3D2823`|
+|Reddish Flesh|Ak17056|Quick Gen|169|80|74|![#A9504A](https://placehold.co/15x15/A9504A/A9504A.png) `#A9504A`|
 |Reddish Grey|AK11017|Standard (3rd Gen)|123|107|82|![#7B6B52](https://placehold.co/15x15/7B6B52/7B6B52.png) `#7B6B52`|
+|Reddish Orange|Ak17035|Quick Gen|211|80|36|![#D35024](https://placehold.co/15x15/D35024/D35024.png) `#D35024`|
 |Reflective Green|AK11158|Standard (3rd Gen)|53|46|17|![#352E11](https://placehold.co/15x15/352E11/352E11.png) `#352E11`|
 |Retarder|AK11231|Auxiliary (3rd Gen)|213|213|213|![#D5D5D5](https://placehold.co/15x15/D5D5D5/D5D5D5.png) `#D5D5D5`|
 |Rlm 02 Rlm-grau (1938)|AK11811|Air (3rd Gen)|151|148|129|![#979481](https://placehold.co/15x15/979481/979481.png) `#979481`|
@@ -749,15 +814,18 @@
 |Rotbraun Base|AK168|AFV|67|50|42|![#43322A](https://placehold.co/15x15/43322A/43322A.png) `#43322A`|
 |Rotbraun Light|AK170|AFV|130|81|51|![#825133](https://placehold.co/15x15/825133/825133.png) `#825133`|
 |Rotbraun Shadow|AK169|AFV|108|66|44|![#6C422C](https://placehold.co/15x15/6C422C/6C422C.png) `#6C422C`|
+|Rotten Green|Ak17022|Quick Gen|134|164|40|![#86A428](https://placehold.co/15x15/86A428/86A428.png) `#86A428`|
 |Rubber / Tires|AK720|General|56|56|56|![#383838](https://placehold.co/15x15/383838/383838.png) `#383838`|
 |Rubber Black|AK11027|Standard (3rd Gen)|41|37|26|![#29251A](https://placehold.co/15x15/29251A/29251A.png) `#29251A`|
 |Ruby|AK11084|Standard (3rd Gen)|207|71|71|![#CF4747](https://placehold.co/15x15/CF4747/CF4747.png) `#CF4747`|
+|Russet Shadow|AK11277|Color Punch (3rd Gen)|50|28|18|![#321C12](https://placehold.co/15x15/321C12/321C12.png) `#321C12`|
 |Russian 4bo Base|AK031|AFV|83|91|54|![#535B36](https://placehold.co/15x15/535B36/535B36.png) `#535B36`|
 |Russian 4bo Dark Base|AK030|AFV|55|53|40|![#373528](https://placehold.co/15x15/373528/373528.png) `#373528`|
 |Russian 4bo High Light|AK033|AFV|114|124|72|![#727C48](https://placehold.co/15x15/727C48/727C48.png) `#727C48`|
 |Russian 4bo Light Base|AK032|AFV|94|102|61|![#5E663D](https://placehold.co/15x15/5E663D/5E663D.png) `#5E663D`|
 |Russian 4bo Shadow|AK029|AFV|55|51|48|![#373330](https://placehold.co/15x15/373330/373330.png) `#373330`|
 |Russian 4bo Shine|AK034|AFV|153|167|108|![#99A76C](https://placehold.co/15x15/99A76C/99A76C.png) `#99A76C`|
+|Russian Blue|Ak17078|Quick Gen|16|58|96|![#103A60](https://placehold.co/15x15/103A60/103A60.png) `#103A60`|
 |Russian Blue Base|AK11432|Figures (3rd Gen)|18|22|31|![#12161F](https://placehold.co/15x15/12161F/12161F.png) `#12161F`|
 |Russian Blue Lights|AK11431|Figures (3rd Gen)|34|40|54|![#222836](https://placehold.co/15x15/222836/222836.png) `#222836`|
 |Russian Dark Brown 6k|AK11369|AFV (3rd Gen)|50|21|7|![#321507](https://placehold.co/15x15/321507/321507.png) `#321507`|
@@ -765,6 +833,7 @@
 |Russian Green 4bo|AK11368|AFV (3rd Gen)|76|77|37|![#4C4D25](https://placehold.co/15x15/4C4D25/4C4D25.png) `#4C4D25`|
 |Russian Green Surface Primer|AK11246|Primer (3rd Gen)|56|91|47|![#385B2F](https://placehold.co/15x15/385B2F/385B2F.png) `#385B2F`|
 |Russian Sand 7|AK11370|AFV (3rd Gen)|150|126|80|![#967E50](https://placehold.co/15x15/967E50/967E50.png) `#967E50`|
+|Russian Uniform|Ak17077|Quick Gen|79|88|33|![#4F5821](https://placehold.co/15x15/4F5821/4F5821.png) `#4F5821`|
 |Russian Uniform Base|AK11430|Figures (3rd Gen)|89|95|35|![#595F23](https://placehold.co/15x15/595F23/595F23.png) `#595F23`|
 |Russian Uniform Base -49-|AK3122|Figures|93|93|55|![#5D5D37](https://placehold.co/15x15/5D5D37/5D5D37.png) `#5D5D37`|
 |Russian Uniform Lights|AK11429|Figures (3rd Gen)|110|115|33|![#6E7321](https://placehold.co/15x15/6E7321/6E7321.png) `#6E7321`|
@@ -773,8 +842,8 @@
 |Rust Surface Primer|AK11250|Primer (3rd Gen)|133|47|37|![#852F25](https://placehold.co/15x15/852F25/852F25.png) `#852F25`|
 |Rusty Brass|AK11195|Metallic (3rd Gen)|160|77|11|![#A04D0B](https://placehold.co/15x15/A04D0B/A04D0B.png) `#A04D0B`|
 |Rusty Gold|AK11193|Metallic (3rd Gen)|115|75|3|![#734B03](https://placehold.co/15x15/734B03/734B03.png) `#734B03`|
-|Rusty Tracks|AK721|General|77|59|39|![#4D3B27](https://placehold.co/15x15/4D3B27/4D3B27.png) `#4D3B27`|
 |Rusty Tracks|AK721|AFV|77|59|39|![#4D3B27](https://placehold.co/15x15/4D3B27/4D3B27.png) `#4D3B27`|
+|Rusty Tracks|AK721|General|77|59|39|![#4D3B27](https://placehold.co/15x15/4D3B27/4D3B27.png) `#4D3B27`|
 |S.c.c. No.15 Olive Drab|AK11386|AFV (3rd Gen)|77|75|50|![#4D4B32](https://placehold.co/15x15/4D4B32/4D4B32.png) `#4D4B32`|
 |S.c.c. No.1a Very Dark Brown|AK11384|AFV (3rd Gen)|55|30|23|![#371E17](https://placehold.co/15x15/371E17/371E17.png) `#371E17`|
 |S.c.c. No.2 Brown|AK11385|AFV (3rd Gen)|133|95|46|![#855F2E](https://placehold.co/15x15/855F2E/855F2E.png) `#855F2E`|
@@ -791,8 +860,8 @@
 |Sepia|AK11219|Ink (3rd Gen)|35|13|0|![#230D00](https://placehold.co/15x15/230D00/230D00.png) `#230D00`|
 |Shadow Flesh|AK11404|Figures (3rd Gen)|144|67|59|![#90433B](https://placehold.co/15x15/90433B/90433B.png) `#90433B`|
 |Shadow Flesh -29-|AK3014|Figures|120|52|43|![#78342B](https://placehold.co/15x15/78342B/78342B.png) `#78342B`|
-|Shadow Rust|AK710|General|75|61|50|![#4B3D32](https://placehold.co/15x15/4B3D32/4B3D32.png) `#4B3D32`|
 |Shadow Rust|AK710|AFV|75|61|50|![#4B3D32](https://placehold.co/15x15/4B3D32/4B3D32.png) `#4B3D32`|
+|Shadow Rust|AK710|General|75|61|50|![#4B3D32](https://placehold.co/15x15/4B3D32/4B3D32.png) `#4B3D32`|
 |Sickly Pink|AK11060|Standard (3rd Gen)|246|175|145|![#F6AF91](https://placehold.co/15x15/F6AF91/F6AF91.png) `#F6AF91`|
 |Silver|AK11209|Metallic (3rd Gen)|160|170|172|![#A0AAAC](https://placehold.co/15x15/A0AAAC/A0AAAC.png) `#A0AAAC`|
 |Silver & Metal Midtones|AK3035|Figures|210|210|210|![#D2D2D2](https://placehold.co/15x15/D2D2D2/D2D2D2.png) `#D2D2D2`|
@@ -802,19 +871,32 @@
 |Skin|AK11221|Ink (3rd Gen)|148|55|24|![#943718](https://placehold.co/15x15/943718/943718.png) `#943718`|
 |Sky Blue|AK11175|Standard (3rd Gen)|136|194|205|![#88C2CD](https://placehold.co/15x15/88C2CD/88C2CD.png) `#88C2CD`|
 |Sky Grey|AK11012|Standard (3rd Gen)|187|186|182|![#BBBAB6](https://placehold.co/15x15/BBBAB6/BBBAB6.png) `#BBBAB6`|
-|Sla Blue|AK11356|AFV (3rd Gen)|67|96|92|![#43605C](https://placehold.co/15x15/43605C/43605C.png) `#43605C`|
 |Sla Blue|AK794|AFV|86|104|104|![#566868](https://placehold.co/15x15/566868/566868.png) `#566868`|
+|Sla Blue|AK11356|AFV (3rd Gen)|67|96|92|![#43605C](https://placehold.co/15x15/43605C/43605C.png) `#43605C`|
 |Slate No.34|AK11375|AFV (3rd Gen)|77|76|45|![#4D4C2D](https://placehold.co/15x15/4D4C2D/4D4C2D.png) `#4D4C2D`|
+|Slime Green|AK11275|Color Punch (3rd Gen)|117|160|69|![#75A045](https://placehold.co/15x15/75A045/75A045.png) `#75A045`|
 |Smoke Black|AK11028|Standard (3rd Gen)|43|43|33|![#2B2B21](https://placehold.co/15x15/2B2B21/2B2B21.png) `#2B2B21`|
 |Snow Blue|AK11174|Standard (3rd Gen)|202|228|225|![#CAE4E1](https://placehold.co/15x15/CAE4E1/CAE4E1.png) `#CAE4E1`|
+|Soft Black|Ak17050|Quick Gen|115|111|112|![#736F70](https://placehold.co/15x15/736F70/736F70.png) `#736F70`|
+|Solar Yellow|Ak17012|Quick Gen|236|169|0|![#ECA900](https://placehold.co/15x15/ECA900/ECA900.png) `#ECA900`|
 |Sooty Black|AK11222|Ink (3rd Gen)|95|93|72|![#5F5D48](https://placehold.co/15x15/5F5D48/5F5D48.png) `#5F5D48`|
+|Space Dark Green|Ak17019|Quick Gen|36|100|84|![#246454](https://placehold.co/15x15/246454/246454.png) `#246454`|
+|Space Green|Ak17017|Quick Gen|3|101|50|![#036532](https://placehold.co/15x15/036532/036532.png) `#036532`|
+|Space Grey|Ak17045|Quick Gen|164|166|181|![#A4A6B5](https://placehold.co/15x15/A4A6B5/A4A6B5.png) `#A4A6B5`|
+|Space Magenta|Ak17001|Quick Gen|158|22|98|![#9E1662](https://placehold.co/15x15/9E1662/9E1662.png) `#9E1662`|
+|Space Red|Ak17034|Quick Gen|195|59|47|![#C33B2F](https://placehold.co/15x15/C33B2F/C33B2F.png) `#C33B2F`|
+|Space Yellow- Quick Gen Color|Ak17011|Quick Gen|247|206|0|![#F7CE00](https://placehold.co/15x15/F7CE00/F7CE00.png) `#F7CE00`|
 |Spanish Green Acrylic Color|AK736|AFV|90|83|54|![#5A5336](https://placehold.co/15x15/5A5336/5A5336.png) `#5A5336`|
+|Spectral Blue|Ak17028|Quick Gen|53|159|155|![#359F9B](https://placehold.co/15x15/359F9B/359F9B.png) `#359F9B`|
+|Spectral Green|Ak17016|Quick Gen|144|195|94|![#90C35E](https://placehold.co/15x15/90C35E/90C35E.png) `#90C35E`|
 |Spectrum Blue|AK11162|Standard (3rd Gen)|180|190|191|![#B4BEBF](https://placehold.co/15x15/B4BEBF/B4BEBF.png) `#B4BEBF`|
 |Splittermuster Base|AK11414|Figures (3rd Gen)|117|108|69|![#756C45](https://placehold.co/15x15/756C45/756C45.png) `#756C45`|
 |Splittermuster Green Spots|AK11415|Figures (3rd Gen)|48|62|39|![#303E27](https://placehold.co/15x15/303E27/303E27.png) `#303E27`|
 |Star Blue|AK11185|Standard (3rd Gen)|1|71|96|![#014760](https://placehold.co/15x15/014760/014760.png) `#014760`|
 |Stone Grey|AK3004|Figures|83|82|77|![#53524D](https://placehold.co/15x15/53524D/53524D.png) `#53524D`|
 |Strong Dark Blue|AK11187|Standard (3rd Gen)|4|21|31|![#04151F](https://placehold.co/15x15/04151F/04151F.png) `#04151F`|
+|Strong Grey|Ak17044|Quick Gen|92|92|102|![#5C5C66](https://placehold.co/15x15/5C5C66/5C5C66.png) `#5C5C66`|
+|Sun Red|AK11279|Color Punch (3rd Gen)|194|87|68|![#C25744](https://placehold.co/15x15/C25744/C25744.png) `#C25744`|
 |Sunny Skin Tone|AK11055|Standard (3rd Gen)|255|168|79|![#FFA84F](https://placehold.co/15x15/FFA84F/FFA84F.png) `#FFA84F`|
 |Tan / Global Light|AK3026|Figures|148|110|63|![#946E3F](https://placehold.co/15x15/946E3F/946E3F.png) `#946E3F`|
 |Tan Earth|AK11121|Standard (3rd Gen)|125|92|51|![#7D5C33](https://placehold.co/15x15/7D5C33/7D5C33.png) `#7D5C33`|
@@ -822,19 +904,24 @@
 |Tenebrous Grey|AK11026|Standard (3rd Gen)|48|44|33|![#302C21](https://placehold.co/15x15/302C21/302C21.png) `#302C21`|
 |Titanium White|AK11230|Ink (3rd Gen)|255|255|255|![#FFFFFF](https://placehold.co/15x15/FFFFFF/FFFFFF.png) `#FFFFFF`|
 |Tracks Surface Primer|AK11251|Primer (3rd Gen)|93|59|44|![#5D3B2C](https://placehold.co/15x15/5D3B2C/5D3B2C.png) `#5D3B2C`|
-|Turquoise|AK11220|Ink (3rd Gen)|0|94|94|![#005E5E](https://placehold.co/15x15/005E5E/005E5E.png) `#005E5E`|
 |Turquoise|AK11171|Standard (3rd Gen)|0|74|77|![#004A4D](https://placehold.co/15x15/004A4D/004A4D.png) `#004A4D`|
+|Turquoise|AK11220|Ink (3rd Gen)|0|94|94|![#005E5E](https://placehold.co/15x15/005E5E/005E5E.png) `#005E5E`|
 |Turquoise -76-|AK3068|Figures|15|62|68|![#0F3E44](https://placehold.co/15x15/0F3E44/0F3E44.png) `#0F3E44`|
+|Turquoise Blue|Ak17029|Quick Gen|0|98|133|![#006285](https://placehold.co/15x15/006285/006285.png) `#006285`|
+|Turquoise Green|Ak17030|Quick Gen|0|103|99|![#006763](https://placehold.co/15x15/006763/006763.png) `#006763`|
 |US Field Drab -23-|AK3075|Figures|146|103|35|![#926723](https://placehold.co/15x15/926723/926723.png) `#926723`|
 |Ultramarine|AK11179|Standard (3rd Gen)|30|53|123|![#1E357B](https://placehold.co/15x15/1E357B/1E357B.png) `#1E357B`|
+|Ultramarine Blue|Ak17027|Quick Gen|35|56|113|![#233871](https://placehold.co/15x15/233871/233871.png) `#233871`|
 |Umber / British Uniform Shadow -35-|AK3083|Figures|43|38|32|![#2B2620](https://placehold.co/15x15/2B2620/2B2620.png) `#2B2620`|
 |Us Army Helo Drab Fs 34031|AK11872|Air (3rd Gen)|70|71|66|![#464742](https://placehold.co/15x15/464742/464742.png) `#464742`|
 |Us Dark Green|AK11157|Standard (3rd Gen)|66|57|16|![#423910](https://placehold.co/15x15/423910/423910.png) `#423910`|
 |Us Interior Yellow Green|AK11859|Air (3rd Gen)|134|133|103|![#868567](https://placehold.co/15x15/868567/868567.png) `#868567`|
 |Us Olive Base Uniform|AK11433|Figures (3rd Gen)|84|76|30|![#544C1E](https://placehold.co/15x15/544C1E/544C1E.png) `#544C1E`|
+|Us Olive Uniform|Ak17074|Quick Gen|115|106|41|![#736A29](https://placehold.co/15x15/736A29/736A29.png) `#736A29`|
 |Usmc Forest Green Nr28 (fs34079)|AK4013|AFV|63|66|47|![#3F422F](https://placehold.co/15x15/3F422F/3F422F.png) `#3F422F`|
 |Usmc Green Fs 34095|AK11874|Air (3rd Gen)|88|90|25|![#585A19](https://placehold.co/15x15/585A19/585A19.png) `#585A19`|
 |Usmc Sand Fs 33711|AK11871|Air (3rd Gen)|248|208|146|![#F8D092](https://placehold.co/15x15/F8D092/F8D092.png) `#F8D092`|
+|Vampire Flesh|Ak17064|Quick Gen|155|115|123|![#9B737B](https://placehold.co/15x15/9B737B/9B737B.png) `#9B737B`|
 |Vampiric Flesh|AK11057|Standard (3rd Gen)|207|188|129|![#CFBC81](https://placehold.co/15x15/CFBC81/CFBC81.png) `#CFBC81`|
 |Varnish Gloss|AK11239|Primer (3rd Gen)|254|254|254|![#FEFEFE](https://placehold.co/15x15/FEFEFE/FEFEFE.png) `#FEFEFE`|
 |Varnish Matt|AK11237|Primer (3rd Gen)|218|219|225|![#DADBE1](https://placehold.co/15x15/DADBE1/DADBE1.png) `#DADBE1`|
@@ -843,6 +930,8 @@
 |Vermillion|AK11090|Standard (3rd Gen)|196|76|51|![#C44C33](https://placehold.co/15x15/C44C33/C44C33.png) `#C44C33`|
 |Violet -70-|AK3094|Figures|84|58|123|![#543A7B](https://placehold.co/15x15/543A7B/543A7B.png) `#543A7B`|
 |Violet Red|AK11075|Standard (3rd Gen)|87|53|54|![#573536](https://placehold.co/15x15/573536/573536.png) `#573536`|
+|Vivid Flesh|Ak17036|Quick Gen|225|103|62|![#E1673E](https://placehold.co/15x15/E1673E/E1673E.png) `#E1673E`|
+|Vivid Green|Ak17018|Quick Gen|38|118|49|![#267631](https://placehold.co/15x15/267631/267631.png) `#267631`|
 |Volcanic Yellow|AK11042|Standard (3rd Gen)|240|146|24|![#F09218](https://placehold.co/15x15/F09218/F09218.png) `#F09218`|
 |WWI Brithish Khaki Brown Base|AK4043|AFV|59|52|34|![#3B3422](https://placehold.co/15x15/3B3422/3B3422.png) `#3B3422`|
 |WWI Brithish Khaki Brown Highlights|AK4041|AFV|97|82|51|![#615233](https://placehold.co/15x15/615233/615233.png) `#615233`|
@@ -859,8 +948,10 @@
 |Waffen Green|AK11420|Figures (3rd Gen)|50|63|35|![#323F23](https://placehold.co/15x15/323F23/323F23.png) `#323F23`|
 |Waffen Red Brown|AK11419|Figures (3rd Gen)|75|45|37|![#4B2D25](https://placehold.co/15x15/4B2D25/4B2D25.png) `#4B2D25`|
 |Warm Grey|AK11009|Standard (3rd Gen)|182|168|139|![#B6A88B](https://placehold.co/15x15/B6A88B/B6A88B.png) `#B6A88B`|
-|Washable White Paint|AK11372|AFV (3rd Gen)|255|255|255|![#FFFFFF](https://placehold.co/15x15/FFFFFF/FFFFFF.png) `#FFFFFF`|
+|Warm Orange|Ak17009|Quick Gen|242|141|27|![#F28D1B](https://placehold.co/15x15/F28D1B/F28D1B.png) `#F28D1B`|
+|Warm Yellow- Quick Gen Color|Ak17010|Quick Gen|253|196|5|![#FDC405](https://placehold.co/15x15/FDC405/FDC405.png) `#FDC405`|
 |Washable White Paint|AK751|AFV|255|255|255|![#FFFFFF](https://placehold.co/15x15/FFFFFF/FFFFFF.png) `#FFFFFF`|
+|Washable White Paint|AK11372|AFV (3rd Gen)|255|255|255|![#FFFFFF](https://placehold.co/15x15/FFFFFF/FFFFFF.png) `#FFFFFF`|
 |Weathered Wood|AK783|General|70|61|52|![#463D34](https://placehold.co/15x15/463D34/463D34.png) `#463D34`|
 |Western Appoaches Blue|AK5044|Naval|193|209|198|![#C1D1C6](https://placehold.co/15x15/C1D1C6/C1D1C6.png) `#C1D1C6`|
 |Western Appoaches Green|AK5042|Naval|112|147|105|![#709369](https://placehold.co/15x15/709369/709369.png) `#709369`|
@@ -869,13 +960,16 @@
 |White Acrylic Color|AK738|General|255|255|255|![#FFFFFF](https://placehold.co/15x15/FFFFFF/FFFFFF.png) `#FFFFFF`|
 |White Grey|AK11003|Standard (3rd Gen)|245|245|237|![#F5F5ED](https://placehold.co/15x15/F5F5ED/F5F5ED.png) `#F5F5ED`|
 |White Primer|AK11240|Primer (3rd Gen)|234|234|234|![#EAEAEA](https://placehold.co/15x15/EAEAEA/EAEAEA.png) `#EAEAEA`|
+|White Shadow|Ak17043|Quick Gen|202|202|202|![#CACACA](https://placehold.co/15x15/CACACA/CACACA.png) `#CACACA`|
 |Wine Red|AK11096|Standard (3rd Gen)|105|20|13|![#69140D](https://placehold.co/15x15/69140D/69140D.png) `#69140D`|
-|Wood Base|AK11351|AFV (3rd Gen)|165|148|104|![#A59468](https://placehold.co/15x15/A59468/A59468.png) `#A59468`|
+|Winter Grey|Ak17041|Quick Gen|119|138|142|![#778A8E](https://placehold.co/15x15/778A8E/778A8E.png) `#778A8E`|
+|Wood|Ak17062|Quick Gen|96|48|25|![#603019](https://placehold.co/15x15/603019/603019.png) `#603019`|
 |Wood Base|AK779|General|165|151|106|![#A5976A](https://placehold.co/15x15/A5976A/A5976A.png) `#A5976A`|
+|Wood Base|AK11351|AFV (3rd Gen)|165|148|104|![#A59468](https://placehold.co/15x15/A59468/A59468.png) `#A59468`|
 |Wood Grain|AK781|General|80|58|45|![#503A2D](https://placehold.co/15x15/503A2D/503A2D.png) `#503A2D`|
-|Wooden Deck|AK730|Naval|173|149|87|![#AD9557](https://placehold.co/15x15/AD9557/AD9557.png) `#AD9557`|
 |Wooden Deck|AK730|General|173|149|87|![#AD9557](https://placehold.co/15x15/AD9557/AD9557.png) `#AD9557`|
 |Wooden Deck|AK5032|Naval|212|183|139|![#D4B78B](https://placehold.co/15x15/D4B78B/D4B78B.png) `#D4B78B`|
+|Wooden Deck|AK730|Naval|173|149|87|![#AD9557](https://placehold.co/15x15/AD9557/AD9557.png) `#AD9557`|
 |Wwi British Khaki Brown Base|AK11301|AFV (3rd Gen)|82|65|45|![#52412D](https://placehold.co/15x15/52412D/52412D.png) `#52412D`|
 |Wwi French Artillery Grey|AK11303|AFV (3rd Gen)|84|93|108|![#545D6C](https://placehold.co/15x15/545D6C/545D6C.png) `#545D6C`|
 |Wwi French Brown|AK11304|AFV (3rd Gen)|77|42|23|![#4D2A17](https://placehold.co/15x15/4D2A17/4D2A17.png) `#4D2A17`|
